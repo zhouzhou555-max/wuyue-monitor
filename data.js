@@ -5,7 +5,7 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-11-29 09:37";
+window.UPDATED_AT = "2026-11-29 09:42";
 
 window.DATA = {
   "2026-11-23": [
@@ -620,6 +620,66 @@ window.DATA = {
       "confidence": "ok",
       "note": "竞品天虹商场店庆活动",
       "id": 1006
+    },
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "猛果喜剧",
+      "title": "猛果喜剧温州印象城MEGA店正式营业，12月2日起开演",
+      "mall": "wz",
+      "floor": "—",
+      "category": "文娱",
+      "when": "2026-11-25",
+      "source": "东方演出网",
+      "sourceUrl": "https://www.df962388.com/news/460049.html",
+      "confidence": "ok",
+      "note": "竞品印象城MEGA新剧场开业，已有事件标题为「猛果喜剧温州印象城MEGA店正式营业，12月2日起开演」，本条为同一事件，不重复输出",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "change",
+      "brand": "达美乐比萨/西西弗书店/小菜园",
+      "title": "衢州银泰城内达美乐比萨、西西弗书店、小菜园等首店围挡装修中",
+      "mall": "qz",
+      "floor": "—",
+      "category": "餐饮/书店",
+      "when": "",
+      "source": "衢州晚报",
+      "sourceUrl": "https://qzwb.qz828.com/html/2026-11/18/content_15895_4023543.htm",
+      "confidence": "pending",
+      "note": "已有事件标题为「衢州银泰城达美乐比萨、西西弗书店、小菜园等首店围挡装修中」，不重复输出",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "漳州天虹",
+      "title": "漳州天虹11.14-12.26店庆，11.28-29律动音乐会、11.29周年庆蛋糕免费吃",
+      "mall": "zz",
+      "floor": "—",
+      "category": "商场活动",
+      "when": "2026-11-28",
+      "source": "新浪",
+      "sourceUrl": "https://k.sina.cn/article_2729129850_a2ab377a01901qqml.html?from=news&subch=onews",
+      "confidence": "ok",
+      "note": "已有事件标题为「漳州天虹11.14-12.26店庆…」，不重复输出",
+      "id": 1002
+    },
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "吾悦广场",
+      "title": "平潭吾悦广场11月六家新店集中开业，含3家平潭首店及京龄福建首店",
+      "mall": "pt",
+      "floor": "—",
+      "category": "新店开业",
+      "when": "2026-11-23",
+      "source": "华声在线",
+      "sourceUrl": "https://www.voc.com.cn/news/202611/34337348.html",
+      "confidence": "ok",
+      "note": "已有事件标题为「平潭吾悦广场11月六家新店集中开业…」，不重复输出",
+      "id": 1003
     }
   ]
 };
