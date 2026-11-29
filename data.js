@@ -5,71 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-11-28 10:14";
+window.UPDATED_AT = "2026-11-29 09:37";
 
 window.DATA = {
-  "2026-11-22": [
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "",
-      "title": "仙居吾悦广场举办「尚德守法 共享食安」百姓点检进商圈活动",
-      "mall": "xj",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-11-21",
-      "source": "中国市场监管报",
-      "sourceUrl": "http://www.cmrnn.com.cn/content/2026-11/21/content_299162.html",
-      "confidence": "ok",
-      "note": "仙居县市场监管局在吾悦广场组织食品安全宣传周主题活动",
-      "id": 1000
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "",
-      "title": "玉环吾悦广场等采购团参加「商超玉环行」选品会",
-      "mall": "yh",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-11-20",
-      "source": "新浪",
-      "sourceUrl": "https://k.sina.com.cn/article_1395622123_m532f80eb03301qpe2.html",
-      "confidence": "ok",
-      "note": "玉环农文商旅推介活动配套选品会，吾悦广场、万达、大润发、盒马等采购团现场洽谈",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "漳州碧湖万达广场接受消防部门联合火灾隐患排查",
-      "mall": "zz",
-      "floor": "—",
-      "category": "竞品动态",
-      "when": "2026-11-16",
-      "source": "福建消防",
-      "sourceUrl": "http://fj.119.gov.cn/xw/gddt/202611/t20261120_120783.htm",
-      "confidence": "ok",
-      "note": "漳州支队联合市商务局检查碧湖万达广场消防安全",
-      "id": 1002
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "芗城万达广场开展第四季度消防疏散暨反恐防暴实战演练",
-      "mall": "zz",
-      "floor": "—",
-      "category": "竞品动态",
-      "when": "2026-11-19",
-      "source": "芗城新闻网",
-      "sourceUrl": "http://www.xcxc.cn/system/2026/11/21/031413498.shtml",
-      "confidence": "ok",
-      "note": "金品社区联合芗城万达广场开展演练",
-      "id": 1003
-    }
-  ],
   "2026-11-23": [
     {
       "type": "activity",
@@ -575,6 +513,113 @@ window.DATA = {
       "confidence": "ok",
       "note": "拥军市集活动",
       "id": 1005
+    }
+  ],
+  "2026-11-29": [
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "猛果喜剧",
+      "title": "猛果喜剧温州印象城MEGA店正式营业，12月2日起开演",
+      "mall": "wz",
+      "floor": "—",
+      "category": "文娱",
+      "when": "2026-12-02",
+      "source": "东风票务",
+      "sourceUrl": "https://www.df962388.com/news/460049.html",
+      "confidence": "ok",
+      "note": "竞品印象城MEGA新剧场开业",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "温州滨江万象城",
+      "title": "温州滨江万象城饼干塔圣诞树亮灯，11.19-12.31整点飘雪",
+      "mall": "wz",
+      "floor": "3号门沿江广场",
+      "category": "活动",
+      "when": "2026-11-19",
+      "source": "今日头条",
+      "sourceUrl": "https://www.toutiao.com/w/1882901339373580/?wid=1795675305460#comment",
+      "confidence": "ok",
+      "note": "竞品滨江万象城圣诞主题活动",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "达美乐比萨、西西弗书店、小菜园",
+      "title": "衢州银泰城达美乐比萨、西西弗书店、小菜园等首店围挡装修中",
+      "mall": "qz",
+      "floor": "—",
+      "category": "餐饮/零售",
+      "when": "",
+      "source": "衢州晚报",
+      "sourceUrl": "https://qzwb.qz828.com/html/2026-11/18/content_15895_4023543.htm",
+      "confidence": "pending",
+      "note": "竞品衢江银泰城新首店筹备中，11月13日现场围挡",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "close",
+      "brand": "乐来购",
+      "title": "乐来购爱琴海店11月25日正式停业，爱琴海奥特莱斯经营承压",
+      "mall": "qz",
+      "floor": "—",
+      "category": "超市",
+      "when": "2026-11-25",
+      "source": "房天下",
+      "sourceUrl": "https://news.fang.com/quzhou/open/55253792.html",
+      "confidence": "ok",
+      "note": "竞品奥特莱斯/时代广场内超市闭店",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "衢州购物公园奥特莱斯",
+      "title": "衢州购物公园奥特莱斯启动周年庆暨元旦活动及烟火巷市集项目采购",
+      "mall": "qz",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-11-26",
+      "source": "衢州市阳光交易服务平台",
+      "sourceUrl": "https://qzygjy.com/jyxx/001004/001004002/001004002003/20261126/b67be2b4-5b7d-473f-9927-b666d01eba56.html",
+      "confidence": "ok",
+      "note": "竞品奥特莱斯周年庆及市集筹备",
+      "id": 1004
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "炉边皮皮",
+      "title": "漳州首店炉边皮皮入驻漳州碧湖万达金街，12月开业",
+      "mall": "zz",
+      "floor": "金街",
+      "category": "烘焙",
+      "when": "2026-12-01",
+      "source": "新浪微博",
+      "sourceUrl": "https://www.sina.cn/weibo/detail/5366618704055073.html",
+      "confidence": "pending",
+      "note": "竞品碧湖万达新店，仅公布12月开业",
+      "id": 1005
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "漳州天虹",
+      "title": "漳州天虹11.14-12.26店庆，11.28-29律动音乐会、11.29周年庆蛋糕免费吃",
+      "mall": "zz",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-11-14",
+      "source": "新浪",
+      "sourceUrl": "https://k.sina.cn/article_2729129850_a2ab377a01901qqml.html?from=news&subch=onews",
+      "confidence": "ok",
+      "note": "竞品天虹商场店庆活动",
+      "id": 1006
     }
   ]
 };
