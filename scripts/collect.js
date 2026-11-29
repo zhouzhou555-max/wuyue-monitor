@@ -82,9 +82,11 @@ function buildQueries() {
   const seen = new Set();
   for (const m of MALLS) {
     for (const c of COMPETITORS[m.id] || []) {
-      if (seen.has(c.name)) continue;
-      seen.add(c.name);
-      qs.push({ mall: m.id, q: `${c.name} 开业 新店 闭店${tail}` });
+      const place = `${m.city} ${c.name}`;
+      if (seen.has(place)) continue;
+      seen.add(place);
+      qs.push({ mall: m.id, q: `${place} 开业 新店 闭店${tail}` });
+      qs.push({ mall: m.id, q: `${place} 周年庆 店庆 市集 音乐节 IP展 亮灯${tail}` });
     }
   }
   return qs;
@@ -135,6 +137,28 @@ function guessMallFromCompetitor(text) {
   return null;
 }
 
+const districts = {wz:'鹿城 瓯海 龙湾',hy:'黄岩',lq:'路桥',xj:'仙居',tzw:'椒江 台州湾',yh:'玉环',qz:'柯城 衢江',ra:'瑞安',yw:'义乌',zz:'芗城 龙文',jj:'晋江',pt:'平潭'};
+function localEvidence(id, text) {
+  const m = MALLS.find(x => x.id === id);
+  return m && [m.city, ...districts[id].split(' ')].some(s => text.includes(s));
+}
+function otherPlace(title) {
+  return /(?:天津|上海南翔|杭州|宝安|平顶山)(?:第.{0,4}家|.{0,5}(?:山姆|万象城|印象城|首店|中骏世界城))/.test(title) || /为宝安区首店/.test(title);
+}
+function duplicate(a,b) {
+  if (a.mall !== b.mall || a.type !== b.type) return false;
+  const clean = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+  const x=clean(a.title), y=clean(b.title);
+  if (x === y && (a.when === b.when || (/20\d\d/.test(x) && x.length>=22))) return true;
+  if (a.when && b.when && a.when !== b.when) return false;
+  if (a.subtype !== b.subtype && !(a.when && a.when === b.when)) return false;
+  if (Math.min(x.length,y.length)<10) return false;
+  const grams=s=>new Set(Array.from({length:s.length-1},(_,i)=>s.slice(i,i+2)));
+  const p=grams(x), q=grams(y);
+  const hits=[...p].filter(v=>q.has(v)).length;
+  return hits/Math.min(p.size,q.size)>=0.83 && (a.brand===b.brand || hits/Math.max(p.size,q.size)>=0.8)
+    || (a.when && a.when===b.when && hits>=25 && hits/Math.min(p.size,q.size)>=0.72);
+}
 function normalize(ev, mallIds) {
   let mall = String(ev.mall || '').trim();
   if (!mallIds.includes(mall)) {
@@ -245,6 +269,7 @@ ${compMap}
 - mall 留空的事件会被系统直接丢弃，务必每条都填。
 
 【提取规则】
+同名连锁须从原文标题或摘要确认事件发生在目标城市或区县。查询词不算地域证据。周年庆、面包市集、展览等有具体场地的活动也要提取。
 1. 提取所有搜索结果里真实出现的动态：新店开业(open)、闭店撤场(close)、品牌调整/升级(change)、大型活动(activity)、竞品商场动态(comp，subtype=open/close/change/event/risk)。
 2. 每条必须来自搜索结果、给出真实 source（媒体名）和 sourceUrl（结果里的真实链接）。严禁编造不存在的品牌或事件。
 3. 【准确性红线——招聘信息一律丢弃】
@@ -275,12 +300,16 @@ ${hitsText}`;
   }
 
   const mallIds = MALLS.map((m) => m.id);
+  const evidence = new Map(searchResults.flatMap(r => r.items.map(i => [i.link, i.title+' '+i.desc])));
+  const prior = Object.values(OLD_DATA).flat();
   const fresh = [];
   let nextId = 1000;
   for (const e of events) {
     const n = normalize(e, mallIds);
     if (!n) continue;
-    if (seenTitles.has(n.title)) continue;
+    const article = evidence.get(n.sourceUrl);
+    if (!article || otherPlace(n.title) || !localEvidence(n.mall,article)) continue;
+    if (prior.some(old=>duplicate(n,old)) || fresh.some(old=>duplicate(n,old))) continue;
     n.id = nextId++;
     fresh.push(n);
   }
@@ -299,7 +328,8 @@ ${hitsText}`;
   console.log(`[collect] 完成，写入 ${fresh.length} 条，data.js 现保留 ${Object.keys(pruned).length} 天`);
 }
 
-main().catch((e) => {
+module.exports = {duplicate,otherPlace,localEvidence,buildQueries};
+if (require.main === module) main().catch((e) => {
   console.error('[collect] 异常：', e);
   process.exit(0);
 });

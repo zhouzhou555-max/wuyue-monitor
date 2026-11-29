@@ -103,21 +103,6 @@ window.DATA = {
     },
     {
       "type": "comp",
-      "subtype": "close",
-      "brand": "凑凑火锅",
-      "title": "上海南翔印象城MEGA凑凑火锅门店关闭，闭店前仍在开展充值促销",
-      "mall": "wz",
-      "floor": "—",
-      "category": "餐饮",
-      "when": "2026-11-21",
-      "source": "大众日报",
-      "sourceUrl": "https://m2.dzplus.dzng.com/share/general/0/NEWS3834506LURWHGSDRGKMA",
-      "confidence": "ok",
-      "note": "消费者充值约10天后门店关闭",
-      "id": 1002
-    },
-    {
-      "type": "comp",
       "subtype": "risk",
       "brand": "温州万象城/印象城MEGA",
       "title": "温州春晖路多家门店闭店，消费向万象城、印象城MEGA、吾悦广场等综合体转移",
@@ -175,21 +160,6 @@ window.DATA = {
       "confidence": "ok",
       "note": "消防联合检查",
       "id": 1006
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "芗城万达广场",
-      "title": "金品社区联合芗城万达广场开展第四季度消防疏散暨反恐防暴实战演练",
-      "mall": "zz",
-      "floor": "—",
-      "category": "竞品商场动态",
-      "when": "2026-11-19",
-      "source": "芗城新闻网",
-      "sourceUrl": "http://www.xcxc.cn/system/2026/11/21/031413498.shtml",
-      "confidence": "ok",
-      "note": "消防宣传月演练活动",
-      "id": 1007
     }
   ],
   "2026-11-24": [
@@ -287,21 +257,6 @@ window.DATA = {
     },
     {
       "type": "comp",
-      "subtype": "open",
-      "brand": "daily天虹心选",
-      "title": "daily天虹心选越秀和樾府店11月21日开业，为宝安区首店",
-      "mall": "zz",
-      "floor": "—",
-      "category": "社区零售",
-      "when": "2026-11-21",
-      "source": "深圳新闻网",
-      "sourceUrl": "https://www.sznews.com/news/content/2026-11/24/content_32221733.htm",
-      "confidence": "ok",
-      "note": "天虹数科旗下社区零售业态在深圳第三家门店",
-      "id": 1003
-    },
-    {
-      "type": "comp",
       "subtype": "close",
       "brand": "金逸影城",
       "title": "金逸影城杭州天虹店公告2027年1月1日停止营业",
@@ -314,21 +269,6 @@ window.DATA = {
       "confidence": "ok",
       "note": "因租赁期截止停业，会员卡可在全国金逸直营门店使用",
       "id": 1004
-    },
-    {
-      "type": "comp",
-      "subtype": "open",
-      "brand": "山姆会员商店",
-      "title": "天津第二家山姆会员商店11月19日开业，为在华第73家门店",
-      "mall": "tzw",
-      "floor": "—",
-      "category": "仓储会员店",
-      "when": "2026-11-19",
-      "source": "观点网",
-      "sourceUrl": "https://www.guandian.hk/article/20261118/10067990.html",
-      "confidence": "ok",
-      "note": "2026年山姆新开10家门店，追平入华30年开店纪录",
-      "id": 1005
     }
   ],
   "2026-11-26": [
@@ -502,21 +442,6 @@ window.DATA = {
     {
       "type": "comp",
       "subtype": "open",
-      "brand": "滨寿司",
-      "title": "滨寿司台州椒江银泰城店11月12日开业，开业十余天仍排队火爆",
-      "mall": "lq",
-      "floor": "五楼",
-      "category": "餐饮",
-      "when": "2026-11-12",
-      "source": "今日头条",
-      "sourceUrl": "https://www.toutiao.com/article/7711981159521075731/?wid=1795595844760",
-      "confidence": "ok",
-      "note": "路桥吾悦竞品银泰城（椒江）新店",
-      "id": 1002
-    },
-    {
-      "type": "comp",
-      "subtype": "open",
       "brand": "金粒门",
       "title": "新鲜零食金粒门进驻南京新百，11月26日正式营业",
       "mall": "xj",
@@ -635,36 +560,6 @@ window.DATA = {
       "confidence": "ok",
       "note": "八周年庆，含IP首展、品牌联名POP-UP等",
       "id": 1002
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "吾悦广场",
-      "title": "台州湾吾悦广场餐饮楼层火锅业态冬季旺季，晚市客流爆满",
-      "mall": "tzw",
-      "floor": "餐饮楼层",
-      "category": "商场运营",
-      "when": "2026-11-27",
-      "source": "台州湾新区政府网",
-      "sourceUrl": "https://www.binhai.gov.cn/art/2026/11/27/art_11034_4471304.html",
-      "confidence": "ok",
-      "note": "暖经济带动火锅业态旺季",
-      "id": 1003
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "吾悦广场",
-      "title": "瑞安好声音「五进」活动11月28日19时走进瑞安吾悦广场",
-      "mall": "ra",
-      "floor": "—",
-      "category": "商场活动",
-      "when": "2026-11-28",
-      "source": "瑞安日报",
-      "sourceUrl": "http://www.rarb.cn/html/2026-11/25/content_587317.htm",
-      "confidence": "ok",
-      "note": "自由声场·吾悦开唱主题活动",
-      "id": 1004
     },
     {
       "type": "activity",
