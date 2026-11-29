@@ -150,8 +150,18 @@ function cleanTitle(value) {
 }
 function sameTitleAndSource(a, b) {
   const source = event => String(event.sourceUrl || '').split('#')[0];
-  const title = cleanTitle(a.title);
-  return Boolean(title && source(a) && title === cleanTitle(b.title) && source(a) === source(b));
+  if (!source(a) || source(a) !== source(b)) return false;
+  const aTitle = cleanTitle(a.title);
+  const bTitle = cleanTitle(b.title);
+  if (!aTitle || !bTitle) return false;
+  if (aTitle === bTitle) return true;
+  if (a.when && b.when && a.when !== b.when) return false;
+  // 同一新闻内，“银泰城内”和“银泰城”是同一场地的不同写法。
+  const withoutVenueParticle = title => title.replace(/(购物中心|商业广场|广场|银泰城|万象城|印象城mega)内/g, '$1');
+  return withoutVenueParticle(aTitle) === withoutVenueParticle(bTitle);
+}
+function markedDuplicate(event) {
+  return /不(?:要|再)?重复(?:输出|录入|写入|收录)|(?:与|和)已有(?:事件|记录)[^。！？]{0,160}(?:同一事件|重复)/.test(String(event.note || ''));
 }
 function duplicate(a,b) {
   if (a.mall !== b.mall) return false;
@@ -170,6 +180,7 @@ function duplicate(a,b) {
     || (a.when && a.when===b.when && hits>=25 && hits/Math.min(p.size,q.size)>=0.72);
 }
 function normalize(ev, mallIds) {
+  if (markedDuplicate(ev)) return null;
   let mall = String(ev.mall || '').trim();
   if (!mallIds.includes(mall)) {
     const g = guessMallFromCompetitor((ev.brand || '') + ' ' + (ev.title || ''));
@@ -300,7 +311,7 @@ ${compMap}
    - 判断一家店是「新开业」必须以报道/公告中的开业日期为准；搜索结果只给招聘页时，禁止推断开业时间，更禁止把已营业门店写成筹备中。
    - 大型连锁（盒马、山姆、万达影城等）是否为新店，只看标题/正文是否含「首店/新店/即将开业/X月X日开业」的新闻报道；只有招聘页就丢弃。
 4. 围挡施工、政府设立公示等有明确进展信号的，when 留空、confidence 用 pending，title 如实写「筹备中/公示中」，不得写成「开业」。
-5. 与下面「已有事件」标题完全相同或明显同一件事的，不要重复输出。
+5. 与下面「已有事件」标题完全相同或明显同一件事的，从 events 中省略整条记录。note 只写活动事实，不写已有事件标题、不重复输出等判断过程。
 6. confidence：来源权威且日期明确=ok，其余=pending。
 7. 只输出 JSON：{"events":[{...}]}，事件字段：type,subtype,brand,title,mall,floor,category,when(YYYY-MM-DD 或空),source,sourceUrl,confidence,note。events 可为空数组（确实没有才空）。
 
@@ -350,7 +361,7 @@ ${hitsText}`;
   console.log(`[collect] 完成，写入 ${fresh.length} 条，data.js 现保留 ${Object.keys(pruned).length} 天`);
 }
 
-module.exports = {duplicate,otherPlace,localEvidence,buildQueries};
+module.exports = {duplicate,markedDuplicate,otherPlace,localEvidence,buildQueries};
 if (require.main === module) main().catch((e) => {
   console.error('[collect] 异常：', e);
   process.exit(0);
