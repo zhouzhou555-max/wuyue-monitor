@@ -5,7 +5,7 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-11-29 10:06";
+window.UPDATED_AT = "2026-11-29 10:41";
 
 window.DATA = {
   "2026-11-23": [
@@ -680,6 +680,21 @@ window.DATA = {
       "confidence": "ok",
       "note": "竞品泉州中骏世界城首店政策支持",
       "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "御山葵炙",
+      "title": "台州市路桥御山葵炙餐饮店在中盛城市广场注册成立",
+      "mall": "lq",
+      "floor": "B1",
+      "category": "餐饮",
+      "when": "2026-11-26",
+      "source": "鱼泡网",
+      "sourceUrl": "https://www.yupao.com/qiye/2126194904270270516.html",
+      "confidence": "pending",
+      "note": "注册地址为中盛城市广场北区地下室商业B1C-034，经营餐饮服务",
+      "id": 1000
     }
   ]
 };
