@@ -5,7 +5,7 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-11-29 09:42";
+window.UPDATED_AT = "2026-11-29 10:06";
 
 window.DATA = {
   "2026-11-23": [
@@ -664,6 +664,66 @@ window.DATA = {
       "sourceUrl": "https://www.voc.com.cn/news/202611/34337348.html",
       "confidence": "ok",
       "note": "已有事件标题为「平潭吾悦广场11月六家新店集中开业…」，不重复输出",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "山姆会员商店",
+      "title": "山姆会员商店台州店11月12日开业，首日客流3.4万、销售额660万元",
+      "mall": "tzw",
+      "floor": "—",
+      "category": "超市",
+      "when": "2026-11-12",
+      "source": "台州日报",
+      "sourceUrl": "http://paper.taizhou.com.cn/taizhou/tzrb/pc/content/202611/16/content_264627.html",
+      "confidence": "ok",
+      "note": "竞品山姆台州店开业，对应台州湾吾悦",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "山姆会员商店",
+      "title": "山姆配合台州等城市新店开业推出《城市你好》原创短片",
+      "mall": "tzw",
+      "floor": "—",
+      "category": "营销活动",
+      "when": "2026-11-28",
+      "source": "新食界",
+      "sourceUrl": "https://www.inewfood.com/sams-club-city-storytelling-local-marketing.html",
+      "confidence": "ok",
+      "note": "竞品山姆台州店营销动作",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "衢州购物公园奥特莱斯",
+      "title": "衢州购物公园奥特莱斯烟火巷市集项目11月27日启动询价采购",
+      "mall": "qz",
+      "floor": "—",
+      "category": "市集",
+      "when": "2026-11-27",
+      "source": "衢州市阳光交易服务平台",
+      "sourceUrl": "https://qzygjy.com/bsj/jyxx/001004/001004002/001004002001/20261127/e2a00b04-6b00-4138-9d12-29d39858db2b.html",
+      "confidence": "ok",
+      "note": "竞品奥特莱斯市集筹备",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "change",
+      "brand": "中骏世界城（泉州）",
+      "title": "中骏世界城首店集聚中心等33个「三新」项目进入拟支持名单",
+      "mall": "jj",
+      "floor": "—",
+      "category": "招商政策",
+      "when": "2026-11-27",
+      "source": "搜狐",
+      "sourceUrl": "https://www.sohu.com/a/1106998887_121106994?scm=10001.325_13-325_13.0.0-1-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.27.1795743864317eTEh6Tq_324",
+      "confidence": "ok",
+      "note": "竞品泉州中骏世界城首店政策支持",
       "id": 1003
     }
   ]
