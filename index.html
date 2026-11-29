@@ -5,115 +5,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>闽浙吾悦商圈动态监控</title>
 <style>
-  :root{
-    --bg:#f5f6f8; --card:#fff; --line:#e6e8ec;
-    --text:#1a1d24; --text2:#5b6472; --text3:#9aa1ad;
-    --brand:#3b5bfd; --brand-soft:#eef1ff;
-    --open:#e5484d; --open-soft:#fdecec;
-    --close:#8a9099; --close-soft:#f1f2f4;
-    --change:#e8912d; --change-soft:#fdf3e6;
-    --act:#3b82f6; --act-soft:#eaf2fe;
-    --comp:#7c5bff; --comp-soft:#f1eeff;
-    --ok:#16a34a;
-    --radius:12px;
-    --shadow:0 1px 2px rgba(20,24,40,.05), 0 6px 18px rgba(20,24,40,.05);
+  :root {
+    color-scheme: light;
+    --canvas:#f6f4ef; --paper:#fffefa; --line:#e6e1d8;
+    --ink:#222620; --muted:#5e655b;
+    --accent:#a53324; --accent-bg:#f9ebe5;
+    --open:#276343; --open-bg:#eaf2e9;
+    --close:#615956; --close-bg:#f0eeeb;
+    --change:#845013; --change-bg:#f8efde;
+    --act:#385977; --act-bg:#eaf0f6;
+    --comp:#655284; --comp-bg:#f0ebf6;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
-       background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
-  a{color:var(--brand);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:900px;margin:0 auto;padding:18px 18px 50px}
-
-  .topbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:2px 0 14px}
-  .brand{display:flex;align-items:center;gap:11px}
-  .logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#3b5bfd,#7c5bff);
-        display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:19px;flex:none}
-  .brand h1{font-size:18px;font-weight:700}
-  .brand .sub{font-size:12px;color:var(--text3)}
-  .meta{text-align:right;font-size:12px;color:var(--text3)}
-  .meta b{color:var(--text2);font-weight:600}
-
-  .switch-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:12px}
-  .seg{display:flex;background:#e9ebef;border-radius:11px;padding:3px;gap:3px}
-  .seg button{border:none;background:transparent;font-size:14px;font-weight:600;color:var(--text2);
-              padding:8px 18px;border-radius:9px;cursor:pointer;transition:.15s;font-family:inherit;white-space:nowrap}
-  .seg button.active{background:#fff;color:var(--text);box-shadow:0 1px 3px rgba(20,24,40,.14)}
-  .seg .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
-
-  .statstrip{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-  .pill{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 13px;font-size:12.5px;color:var(--text2)}
-  .pill b{font-weight:700;font-size:14px}
-  .pill .up{color:var(--open)}
-  .pill .down{color:var(--ok)}
-
-  .filters{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-  .filters .lbl{font-size:12px;color:var(--text3);font-weight:600;margin-right:2px}
-  .chip{border:1px solid var(--line);background:#fff;border-radius:18px;padding:3px 11px;font-size:12px;
-        color:var(--text2);cursor:pointer;transition:.12s;font-family:inherit;white-space:nowrap}
-  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
-
-  /* 分广场区块 */
-  .mall-section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-                box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
-  .mall-head{display:flex;align-items:center;justify-content:space-between;gap:8px;
-             padding:11px 15px;border-bottom:1px solid var(--line);background:#fafbfc}
-  .mall-head .mname{font-weight:700;font-size:14.5px}
-  .mall-head .mcity{font-size:11.5px;color:var(--text3);margin-left:7px}
-  .mall-head .mcount{font-size:11.5px;color:var(--text2);font-weight:600;flex:none}
-  .mall-body{padding:6px 15px 8px}
-
-  .comp-line{font-size:12px;color:var(--text2);padding:7px 2px 5px;border-bottom:1px dashed var(--line)}
-  .comp-line b{color:var(--comp);font-weight:600}
-  .none{font-size:12px;color:var(--text3);padding:10px 2px 8px}
-
-  .evt{display:flex;gap:11px;align-items:flex-start;padding:9px 2px;border-bottom:1px solid var(--line)}
-  .evt:last-child{border-bottom:none}
-  .tag{flex:none;font-size:11px;font-weight:700;padding:3px 9px;border-radius:6px;margin-top:1px;letter-spacing:.5px;white-space:nowrap}
-  .tag.open{background:var(--open-soft);color:var(--open)}
-  .tag.close{background:var(--close-soft);color:var(--close)}
-  .tag.change{background:var(--change-soft);color:var(--change)}
-  .tag.act{background:var(--act-soft);color:var(--act)}
-  .tag.comp{background:var(--comp-soft);color:var(--comp)}
-  .evt .body{flex:1;min-width:0}
-  .evt .t{font-size:13.5px;font-weight:600;line-height:1.4}
-  .evt .t .where{color:var(--text3);font-weight:400;font-size:12.5px}
-  .evt .note{font-size:12.5px;color:var(--text2);margin-top:1px}
-  .evt .meta2{font-size:11.5px;color:var(--text3);margin-top:3px;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
-  .conf{font-weight:600}
-  .conf.ok{color:var(--ok)}
-  .conf.pending{color:var(--change)}
-  .src{font-weight:600}
-
-  .foot{margin-top:22px;padding-top:13px;border-top:1px solid var(--line);font-size:11px;color:var(--text3);
-        display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+  * {box-sizing:border-box}
+  body {margin:0;background:var(--canvas);color:var(--ink);font:15px/1.6 "Microsoft YaHei","PingFang SC","Segoe UI",sans-serif}
+  h1,h2,p {margin:0}
+  button {font:inherit;color:inherit;cursor:pointer}
+  a {color:var(--accent);text-decoration:none}
+  a:hover {text-decoration:underline}
+  :focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+  .wrap {max-width:1220px;margin:auto;padding:36px clamp(16px,4vw,52px) 36px}
+  .topbar {display:flex;justify-content:space-between;align-items:end;gap:20px;padding:0 0 24px;border-bottom:1px solid var(--line)}
+  .brand {border-left:4px solid var(--accent);padding-left:16px}
+  .brand h1 {font-size:clamp(23px,4vw,38px);font-weight:750;line-height:1.25;letter-spacing:-.035em}
+  .sub,.meta {font-size:13px;color:var(--muted)}
+  .sub {margin-top:7px}
+  .meta {text-align:right}
+  .meta b {color:var(--ink);font-variant-numeric:tabular-nums}
+  .layout {display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(24px,4vw,54px);margin-top:24px}
+  .sidebar {position:sticky;top:20px;align-self:start;max-height:calc(100dvh - 40px);overflow:auto;padding:3px}
+  .seg {display:grid;gap:4px}
+  .seg button,.project-list a {border:1px solid transparent;background:transparent;border-radius:8px;padding:8px 10px;text-align:left}
+  .seg button {font-weight:650}
+  .seg button:hover,.project-list a:hover {background:var(--paper);text-decoration:none}
+  .seg button.active {color:var(--accent);background:var(--accent-bg)}
+  .project-title {font-size:12px;font-weight:650;color:var(--muted);padding:16px 10px 6px;margin-top:12px;border-top:1px solid var(--line)}
+  .project-list {display:grid;gap:1px}
+  .project-list a {font-size:13px;padding:4px 10px;color:var(--muted)}
+  .statstrip {display:flex;flex-wrap:wrap;gap:8px 0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .pill {display:flex;align-items:baseline;gap:8px;padding:2px 14px;font-size:13px;color:var(--muted)}
+  .pill + .pill {border-left:1px solid var(--line)}
+  .pill b {font:700 20px/1.2 "Segoe UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+  .filters {display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:14px 0 20px}
+  .lbl {font-size:12px;font-weight:650;color:var(--muted);margin-right:5px}
+  .chip {border:1px solid var(--line);background:var(--paper);border-radius:7px;padding:4px 10px;font-size:13px;white-space:nowrap}
+  .chip:hover {border-color:var(--accent)}
+  .chip.active {color:var(--accent);background:var(--accent-bg);border-color:var(--accent-bg);font-weight:650}
+  .mall-section {background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-bottom:16px;scroll-margin-top:18px}
+  .mall-head {display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:15px 19px;border-bottom:1px solid var(--line)}
+  .mall-head h2 {display:inline;font-size:17px;line-height:1.45}
+  .mcity,.mcount {font-size:12px;color:var(--muted)}
+  .mcity {margin-left:9px}
+  .mcount {flex:none}
+  .mall-body {padding:0 19px}
+  .comp-line,.none {font-size:13px;color:var(--muted);padding:11px 0}
+  .comp-line b {font-weight:600;color:var(--ink)}
+  .comp-line + .evt {border-top:1px solid var(--line)}
+  .evt {padding:15px 0}
+  .evt + .evt {border-top:1px solid var(--line)}
+  .evt-kicker,.meta2 {display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--muted)}
+  .evt-kicker {margin-bottom:5px}
+  .tag {font-size:11px;font-weight:700;border-radius:5px;padding:2px 7px;white-space:nowrap}
+  .tag.open {background:var(--open-bg);color:var(--open)}
+  .tag.close {background:var(--close-bg);color:var(--close)}
+  .tag.change {background:var(--change-bg);color:var(--change)}
+  .tag.act {background:var(--act-bg);color:var(--act)}
+  .tag.comp {background:var(--comp-bg);color:var(--comp)}
+  .tag.risk {background:var(--accent-bg);color:var(--accent)}
+  .t {font-size:16px;font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+  .note {font-size:14px;color:var(--muted);margin:4px 0 0;overflow-wrap:anywhere}
+  .meta2 {margin-top:7px}
+  .conf.ok {color:var(--open)}
+  .conf.pending {color:var(--change)}
+  .src {font-weight:600;overflow-wrap:anywhere}
+  .foot {margin-top:22px;padding-top:13px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  @media (max-width:760px) {
+    .wrap {padding-top:22px}
+    .topbar {align-items:start;flex-direction:column;gap:12px;padding-bottom:16px}
+    .meta {text-align:left}
+    .layout {display:block;margin-top:12px}
+    .sidebar {position:static;max-height:none;padding:0;margin-bottom:12px}
+    .seg {grid-template-columns:1fr 1fr}
+    .seg button {text-align:center;min-height:44px}
+    .project-nav {display:none}
+    .pill {padding:2px 9px}
+    .mall-head {padding:12px 14px}
+    .mall-body {padding:0 14px}
+    .mcity {display:block;margin:2px 0 0}
+    .chip {min-height:36px}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="topbar">
     <div class="brand">
-      <div class="logo">闽</div>
-      <div><h1>闽浙吾悦商圈动态监控</h1><div class="sub">12 家吾悦广场 · 分广场总览 / 竞品动态</div></div>
+      <h1>闽浙吾悦商圈动态监控</h1>
+      <p class="sub">12 家吾悦广场与周边竞品</p>
     </div>
-    <div class="meta">数据更新：<b id="updatedAt">—</b><br>公开信源 AI 采集 · 需人工复核</div>
+    <div class="meta">数据更新 <b id="updatedAt">—</b></div>
   </div>
 
-  <div class="switch-row">
-    <div class="seg">
-      <button id="btnWy" class="active" onclick="switchView('wy')"><span class="dot" style="background:#e5484d"></span>吾悦动态</button>
-      <button id="btnComp" onclick="switchView('comp')"><span class="dot" style="background:#7c5bff"></span>竞品动态</button>
-    </div>
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="seg" aria-label="看板视图">
+        <button id="btnWy" class="active" aria-pressed="true" onclick="switchView('wy')">吾悦动态</button>
+        <button id="btnComp" aria-pressed="false" onclick="switchView('comp')">竞品动态</button>
+      </nav>
+      <nav class="project-nav" aria-label="项目目录">
+        <p class="project-title">跳转至广场</p>
+        <div class="project-list" id="projectList"></div>
+      </nav>
+    </aside>
+    <main>
+      <div class="statstrip" id="stats"></div>
+      <div class="filters" id="filters"></div>
+      <div id="feed"></div>
+    </main>
   </div>
-
-  <div class="statstrip" id="stats"></div>
-  <div class="filters" id="filters"></div>
-
-  <div id="feed"></div>
 
   <div class="foot">
-    <span>闽浙吾悦商圈监控平台 · 内部使用</span>
-    <span>信源：商场公众号 / 本地新闻 / 行业媒体 / 政府公开信息 · 链接可点击核对</span>
+    <p>内部使用 · 公开信源由 AI 采集，重点动态请点击来源核对。</p>
   </div>
 </div>
 
@@ -131,14 +142,11 @@ const TYPES = {
 let view="wy", mallFilter="all", typeFilter="all";
 const DATES=Object.keys(DATA).sort().reverse();
 
-const mallName=id=>{const m=MALLS.find(x=>x.id===id);return m?m.name:(id||"")};
-
-/* 事件归属日期（今天/昨天/前天，或 MM-DD） */
+/* 事件日期缺失时，标注实际收录日 */
 function dateOf(e){
+  if(e.when) return e.when.slice(5);
   const d=DATES.find(x=>(DATA[x]||[]).includes(e));
-  if(!d)return "";
-  const idx=DATES.indexOf(d);
-  return ["今天","昨天","前天"][idx] || d.slice(5);
+  return d ? "收录于 "+d.slice(5) : "";
 }
 
 /* 新鲜度过滤：when 留空(进行中) / 未来 / 近14天内 才显示，过期自动隐藏 */
@@ -150,9 +158,12 @@ function isFresh(e){
 }
 
 /* 来源链接：有原文则渲染可点击 <a>，否则仅来源名 */
+const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, c => ({
+  "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+})[c]);
 function srcLink(source, url){
-  const name = source || "未知来源";
-  if(url && url!=="#" && url!=="") return `<a class="src" href="${url}" target="_blank" rel="noopener">${name} ↗</a>`;
+  const name = escapeHtml(source || "未知来源");
+  if(/^https?:\/\//i.test(url || "")) return `<a class="src" href="${escapeHtml(url)}" target="_blank" rel="noopener">${name} ↗</a>`;
   return `<span class="src">${name}</span>`;
 }
 
@@ -164,7 +175,7 @@ function tagOf(e){
   return '<span class="tag comp">竞品</span>';
 }
 function compTag(e){
-  const map={open:['竞品·新店','open'],close:['竞品·闭店','close'],change:['竞品·调改','change'],event:['竞品·活动','act'],risk:['竞品·风险','open']};
+  const map={open:['竞品·新店','open'],close:['竞品·闭店','close'],change:['竞品·调改','change'],event:['竞品·活动','act'],risk:['竞品·风险','risk']};
   const [label,cls]=map[e.subtype]||['竞品','comp'];
   return `<span class="tag ${cls}">${label}</span>`;
 }
@@ -173,6 +184,8 @@ function switchView(v){
   view=v; typeFilter="all"; mallFilter="all";
   document.getElementById("btnWy").classList.toggle("active",v==="wy");
   document.getElementById("btnComp").classList.toggle("active",v==="comp");
+  document.getElementById("btnWy").setAttribute("aria-pressed",v==="wy");
+  document.getElementById("btnComp").setAttribute("aria-pressed",v==="comp");
   render();
 }
 
@@ -181,7 +194,7 @@ function stats(){
     const L=DATES.flatMap(d=>(DATA[d]||[]).filter(e=>["open","close","change","activity"].includes(e.type)&&isFresh(e)));
     const n=t=>L.filter(e=>e.type===t).length;
     const net=n("open")-n("close");
-    return `<span class="pill">开店 <b>${n("open")}</b></span><span class="pill">闭店 <b>${n("close")}</b></span><span class="pill">调整 <b>${n("change")}</b></span><span class="pill">活动 <b>${n("activity")}</b></span><span class="pill">净 <b class="${net>=0?'up':'down'}">${net>=0?'+':''}${net}</b></span>`;
+    return `<span class="pill">开店 <b>${n("open")}</b></span><span class="pill">闭店 <b>${n("close")}</b></span><span class="pill">调整 <b>${n("change")}</b></span><span class="pill">活动 <b>${n("activity")}</b></span><span class="pill">净开店 <b>${net>=0?'+':''}${net}</b></span>`;
   }
   const total=Object.keys(COMPS).reduce((s,k)=>s+(COMPS[k]||[]).length,0);
   const ev=DATES.reduce((s,d)=>s+(DATA[d]||[]).filter(e=>e.type==="comp"&&isFresh(e)).length,0);
@@ -200,25 +213,16 @@ function filters(){
 function setType(k){typeFilter=k;filters();feed();}
 function setMall(k){mallFilter=k;filters();feed();}
 
-/* 吾悦事件行 */
-function wyEvtRow(e){
-  const meta=[e.floor&&e.floor!=="—"?e.floor:null, e.category].filter(Boolean).join(" · ");
-  return `<div class="evt">${tagOf(e)}
-    <div class="body">
-      <div class="t">${e.title}</div>
-      <div class="note">${e.note||""}</div>
-      <div class="meta2">${dateOf(e)}${meta?" · "+meta:""} · 来源·${srcLink(e.source,e.sourceUrl)} · <span class="conf ${e.confidence==='ok'?'ok':'pending'}">${e.confidence==='ok'?'已确认':'待核实'}</span></div>
-    </div></div>`;
-}
-
-/* 竞品事件行 */
-function compEvtRow(e){
-  return `<div class="evt">${compTag(e)}
-    <div class="body">
-      <div class="t">${e.title} <span class="where">${e.brand}</span></div>
-      <div class="note">${e.note||""}</div>
-      <div class="meta2">${dateOf(e)} · 来源·${srcLink(e.source,e.sourceUrl)} · <span class="conf ${e.confidence==='ok'?'ok':'pending'}">${e.confidence==='ok'?'已确认':'待核实'}</span></div>
-    </div></div>`;
+function evtRow(e){
+  const competitor=e.type==="comp";
+  const context=competitor ? e.brand : [e.floor==="—"?null:e.floor,e.category].filter(Boolean).join(" · ");
+  const confirmed=e.confidence==="ok";
+  return `<article class="evt">
+    <div class="evt-kicker">${competitor?compTag(e):tagOf(e)} <span>${escapeHtml(dateOf(e))}</span>${context?`<span>${escapeHtml(context)}</span>`:""}</div>
+    <p class="t">${escapeHtml(e.title)}</p>
+    ${e.note?`<p class="note">${escapeHtml(e.note)}</p>`:""}
+    <div class="meta2">${srcLink(e.source,e.sourceUrl)} <span class="conf ${confirmed?'ok':'pending'}">${confirmed?'已确认':'待核实'}</span></div>
+  </article>`;
 }
 
 /* 吾悦视图：分广场铺开 */
@@ -232,13 +236,13 @@ function wySections(){
       if(!isFresh(e))return false;
       return true;
     }));
-    html+=`<div class="mall-section">
+    html+=`<section class="mall-section" id="mall-${m.id}">
       <div class="mall-head">
-        <div><span class="mname">${m.name}</span><span class="mcity">${m.city}·${m.prov}</span></div>
+        <div><h2>${m.name}</h2><span class="mcity">${m.city} · ${m.prov}</span></div>
         <span class="mcount">${evts.length?evts.length+" 条动态":""}</span>
       </div>
-      <div class="mall-body">${evts.length?evts.map(wyEvtRow).join(""):'<div class="none">暂无动态</div>'}</div>
-    </div>`;
+      <div class="mall-body">${evts.length?evts.map(evtRow).join(""):'<div class="none">暂无动态</div>'}</div>
+    </section>`;
   });
   return html;
 }
@@ -252,21 +256,24 @@ function compSections(){
     const compNames=comps.map(c=>c.name).join(" / ");
     let body="";
     if(compNames) body+=`<div class="comp-line">主要竞品：<b>${compNames}</b></div>`;
-    if(evts.length) body+=evts.map(compEvtRow).join("");
+    if(evts.length) body+=evts.map(evtRow).join("");
     else body+=`<div class="none">${compNames?"暂无竞品动态":"暂无竞品信息"}</div>`;
-    html+=`<div class="mall-section">
+    html+=`<section class="mall-section" id="mall-${m.id}">
       <div class="mall-head">
-        <div><span class="mname">${m.name}</span><span class="mcity">${m.city}·${m.prov}</span></div>
+        <div><h2>${m.name}</h2><span class="mcity">${m.city} · ${m.prov}</span></div>
         <span class="mcount">${evts.length?evts.length+" 条竞品动态":""}</span>
       </div>
       <div class="mall-body">${body}</div>
-    </div>`;
+    </section>`;
   });
   return html;
 }
 
 function feed(){
   document.getElementById("feed").innerHTML = view==="wy" ? wySections() : compSections();
+  document.getElementById("projectList").innerHTML=MALLS
+    .filter(m=>view==="wy"||mallFilter==="all"||m.id===mallFilter)
+    .map(m=>`<a href="#mall-${m.id}">${m.name}</a>`).join("");
 }
 
 function render(){
