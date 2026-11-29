@@ -145,10 +145,20 @@ function localEvidence(id, text) {
 function otherPlace(title) {
   return /(?:天津|上海南翔|杭州|宝安|平顶山)(?:第.{0,4}家|.{0,5}(?:山姆|万象城|印象城|首店|中骏世界城))/.test(title) || /为宝安区首店/.test(title);
 }
+function cleanTitle(value) {
+  return String(value || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+}
+function sameTitleAndSource(a, b) {
+  const source = event => String(event.sourceUrl || '').split('#')[0];
+  const title = cleanTitle(a.title);
+  return Boolean(title && source(a) && title === cleanTitle(b.title) && source(a) === source(b));
+}
 function duplicate(a,b) {
-  if (a.mall !== b.mall || a.type !== b.type) return false;
-  const clean = s => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-  const x=clean(a.title), y=clean(b.title);
+  if (a.mall !== b.mall) return false;
+  // 同一原文的同一标题不因模型改写类型或日期而成为新事件。
+  if (sameTitleAndSource(a, b)) return true;
+  if (a.type !== b.type) return false;
+  const x=cleanTitle(a.title), y=cleanTitle(b.title);
   if (x === y && (a.when === b.when || (/20\d\d/.test(x) && x.length>=22))) return true;
   if (a.when && b.when && a.when !== b.when) return false;
   if (a.subtype !== b.subtype && !(a.when && a.when === b.when)) return false;
@@ -172,6 +182,17 @@ function normalize(ev, mallIds) {
   const title = String(ev.title || '').trim();
   const source = String(ev.source || '').trim();
   if (!title || !source) return null;
+  let subtype = ALLOW_SUBTYPE.includes(ev.subtype) ? ev.subtype : (type === 'comp' ? 'open' : '');
+  const normalizedTitle = cleanTitle(title);
+  const names = (COMPETITORS[mall] || []).map(c => cleanTitle(c.name));
+  // mall 指关联广场，标题中的实际场地决定动态归类。
+  if (type !== 'comp' && !title.includes('吾悦') && names.some(name => name && normalizedTitle.includes(name))) {
+    const ownType = type;
+    type = 'comp';
+    if (ownType !== 'activity') subtype = ownType;
+    else if (/正式营业|正式开业|新店开业|即将开业/.test(title)) subtype = 'open';
+    else subtype = 'event';
+  }
   // 准确性红线：纯招聘来源/招聘类事件一律丢弃
   const RECRUIT_SITES = ['BOSS直聘', 'boss直聘', '58同城', '赶集网', '招聘网', '智联招聘', '前程无忧', 'zhipin.com'];
   const recruitSrc = RECRUIT_SITES.some((s) => source.includes(s) || String(ev.sourceUrl || '').includes(s));
@@ -181,7 +202,7 @@ function normalize(ev, mallIds) {
   }
   return {
     type,
-    subtype: ALLOW_SUBTYPE.includes(ev.subtype) ? ev.subtype : (type === 'comp' ? 'open' : ''),
+    subtype,
     brand,
     title,
     mall,
@@ -265,6 +286,7 @@ async function main() {
 - 吾悦广场自身的动态：mall 填该吾悦的 id（如温州吾悦的新店 → mall 填 wz）。
 - 竞品商场/超市的动态：mall 填该竞品所对应的吾悦 id，按下面的映射表填：
 ${compMap}
+- 竞品场内的门店开闭、展演、促销和其他活动统一用 type=comp，再用 subtype 区分。mall 是关联的吾悦 id，不能据此把竞品事件重复写成吾悦动态。
 - 示例：温州万象城的新店动态 → mall 填 wz；达美乐在衢州银泰城围挡 → mall 填 qz；山姆台州店开业 → mall 填 tzw。
 - mall 留空的事件会被系统直接丢弃，务必每条都填。
 

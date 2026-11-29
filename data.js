@@ -622,21 +622,6 @@ window.DATA = {
       "id": 1006
     },
     {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "猛果喜剧",
-      "title": "猛果喜剧温州印象城MEGA店正式营业，12月2日起开演",
-      "mall": "wz",
-      "floor": "—",
-      "category": "文娱",
-      "when": "2026-11-25",
-      "source": "东方演出网",
-      "sourceUrl": "https://www.df962388.com/news/460049.html",
-      "confidence": "ok",
-      "note": "竞品印象城MEGA新剧场开业，已有事件标题为「猛果喜剧温州印象城MEGA店正式营业，12月2日起开演」，本条为同一事件，不重复输出",
-      "id": 1000
-    },
-    {
       "type": "comp",
       "subtype": "change",
       "brand": "达美乐比萨/西西弗书店/小菜园",
