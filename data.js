@@ -5,101 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-11-29 10:41";
+window.UPDATED_AT = "2026-11-30 10:20";
 
 window.DATA = {
-  "2026-11-23": [
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "温州吾悦广场",
-      "title": "温州马拉松跑友专属折扣活动（许府牛3.9折、李宁乔丹鸿星尔克3-5.9折、撸宠馆49.9元起）",
-      "mall": "wz",
-      "floor": "—",
-      "category": "商场活动",
-      "when": "2026-11-22",
-      "source": "温州发布/招标网",
-      "sourceUrl": "https://mp.weixin.qq.com/s/C9dm7EAApawY04xLEl_opQ",
-      "confidence": "ok",
-      "note": "2026温州马拉松11月22日开跑，龙湾吾悦广场推出跑友专属优惠",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "温州万象城",
-      "title": "2026温州米其林指南美食荟在滨江万象城举办引发人流车流争议",
-      "mall": "wz",
-      "floor": "—",
-      "category": "竞品商场动态",
-      "when": "2026-11-17",
-      "source": "搜狐",
-      "sourceUrl": "https://www.sohu.com/a/1102747686_121094887",
-      "confidence": "ok",
-      "note": "滨江万象城活动带来人流车流争议",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "risk",
-      "brand": "温州万象城/印象城MEGA",
-      "title": "温州春晖路多家门店闭店，消费向万象城、印象城MEGA、吾悦广场等综合体转移",
-      "mall": "wz",
-      "floor": "—",
-      "category": "商圈动态",
-      "when": "2026-11-20",
-      "source": "网易",
-      "sourceUrl": "https://m.163.com/dy/article/LC9IU0I00545AOQT.html",
-      "confidence": "ok",
-      "note": "反映综合体分流传统街区客流",
-      "id": 1003
-    },
-    {
-      "type": "comp",
-      "subtype": "risk",
-      "brand": "温州万象城/印象城MEGA",
-      "title": "温州下吕浦商圈关店潮蔓延，年轻人转向万象城、印象城MEGA等综合体",
-      "mall": "wz",
-      "floor": "—",
-      "category": "商圈动态",
-      "when": "2026-11-21",
-      "source": "柒零叁网",
-      "sourceUrl": "https://bbs.703804.com/forum.php?mod=viewthread&action=printable&tid=16455895",
-      "confidence": "ok",
-      "note": "传统市中心式微，客流转向综合体",
-      "id": 1004
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "台州宝龙城（宝龙水街）",
-      "title": "台州璟懿实业（椒江宝龙城/宝龙水街项目公司）11月3日被裁定受理破产重整",
-      "mall": "tzw",
-      "floor": "—",
-      "category": "竞品商场动态",
-      "when": "2026-11-03",
-      "source": "新浪财经",
-      "sourceUrl": "https://finance.sina.com.cn/cj/2026-11-12/doc-iniynaxh8515156.shtml",
-      "confidence": "ok",
-      "note": "第一次债权人会议定于12月8日",
-      "id": 1005
-    },
-    {
-      "type": "comp",
-      "subtype": "risk",
-      "brand": "漳州碧湖万达广场",
-      "title": "漳州支队联合市商务局对漳州碧湖万达广场开展火灾隐患排查",
-      "mall": "zz",
-      "floor": "—",
-      "category": "竞品商场动态",
-      "when": "2026-11-16",
-      "source": "福建消防",
-      "sourceUrl": "http://fj.119.gov.cn/xw/gddt/202611/t20261120_120783.htm",
-      "confidence": "ok",
-      "note": "消防联合检查",
-      "id": 1006
-    }
-  ],
   "2026-11-24": [
     {
       "type": "comp",
@@ -695,6 +603,68 @@ window.DATA = {
       "confidence": "pending",
       "note": "注册地址为中盛城市广场北区地下室商业B1C-034，经营餐饮服务",
       "id": 1000
+    }
+  ],
+  "2026-11-30": [
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "青悦城",
+      "title": "2026吉浙对口合作推介会暨「通台携手 椒香四溢」活动在台州青悦城举行",
+      "mall": "tzw",
+      "floor": "—",
+      "category": "商场活动",
+      "when": "2026-11-29",
+      "source": "台州发布",
+      "sourceUrl": "https://tzapp.taizhou.com.cn/webDetails/news?id=3780209&tenantId=64",
+      "confidence": "ok",
+      "note": "11月29日上午在椒江区青悦城购物中心举办通化大米、鲜食玉米等展销推介，活动持续至11月30日。",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "芗城万达广场",
+      "title": "芗城万达外广场举办「为民解忧，综治中心在行动」平安建设主题活动",
+      "mall": "zz",
+      "floor": "外广场",
+      "category": "商场活动",
+      "when": "2026-11-27",
+      "source": "闽南日报",
+      "sourceUrl": "http://www.zzxww.com/pc/content/202611/30/content_190199.html",
+      "confidence": "ok",
+      "note": "11月27日晚芗城区委政法委等单位在芗城万达外广场举办集中宣传与专题晚会融合的平安建设主题活动。",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "泉州晋江万达广场",
+      "title": "金云鹤2026生日应援大屏投放落地泉州晋江万达广场",
+      "mall": "jj",
+      "floor": "—",
+      "category": "商场活动",
+      "when": "2026-11-29",
+      "source": "新浪微博",
+      "sourceUrl": "https://weibo.com/2/detail/5369926246470216?utm_source=star",
+      "confidence": "ok",
+      "note": "11月29日10:00-22:00在晋江万达广场大屏轮播投放粉丝应援内容。",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "risk",
+      "brand": "中骏世界城",
+      "title": "中骏集团将三座中骏世界城作价10.6亿元售予中骏商管抵偿关联欠款",
+      "mall": "jj",
+      "floor": "—",
+      "category": "商业运营",
+      "when": "",
+      "source": "晋江经济报",
+      "sourceUrl": "https://www.toutiao.com/article/7712706113505968666/?wid=1795754431015",
+      "confidence": "pending",
+      "note": "报道提及中骏集团以三座中骏世界城作价10.6亿元售予中骏商管、抵偿关联欠款，被视为重资产模式承压注脚。",
+      "id": 1003
     }
   ]
 };
