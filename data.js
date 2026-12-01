@@ -5,56 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-11-30 10:20";
+window.UPDATED_AT = "2026-12-01 11:08";
 
 window.DATA = {
-  "2026-11-24": [
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "中骏世界城",
-      "title": "泉州中骏世界城一楼中庭40多个香氛品牌布展",
-      "mall": "jj",
-      "floor": "一楼中庭",
-      "category": "活动",
-      "when": "2026-11-23",
-      "source": "华人头条",
-      "sourceUrl": "https://www.52hrtt.com/dbnf/n/w/info/F1795418712148",
-      "confidence": "ok",
-      "note": "竞品商场大型活动，对应晋江吾悦",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "衢州银泰城",
-      "title": "衢州银泰城盒马鲜生店周末客流旺盛",
-      "mall": "qz",
-      "floor": "—",
-      "category": "运营",
-      "when": "2026-11-21",
-      "source": "衢州日报",
-      "sourceUrl": "https://qzrb.qz828.com/html/2026-11/24/content_15614_4041382.htm",
-      "confidence": "ok",
-      "note": "竞品商场运营动态，对应衢州吾悦",
-      "id": 1001
-    },
-    {
-      "type": "activity",
-      "subtype": "",
-      "brand": "平潭吾悦广场",
-      "title": "医保宣传月活动走进平潭吾悦广场中庭",
-      "mall": "pt",
-      "floor": "中庭",
-      "category": "活动",
-      "when": "",
-      "source": "华声在线",
-      "sourceUrl": "https://www.voc.com.cn/news/202611/34326718.html",
-      "confidence": "pending",
-      "note": "2027年度基本医保全民参保集中宣传月主题活动",
-      "id": 1002
-    }
-  ],
   "2026-11-25": [
     {
       "type": "open",
@@ -665,6 +618,98 @@ window.DATA = {
       "confidence": "pending",
       "note": "报道提及中骏集团以三座中骏世界城作价10.6亿元售予中骏商管、抵偿关联欠款，被视为重资产模式承压注脚。",
       "id": 1003
+    }
+  ],
+  "2026-12-01": [
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "猛果喜剧",
+      "title": "猛果喜剧温州印象城MEGA新剧场12月2日起开业首周演出",
+      "mall": "wz",
+      "floor": "L3猛果剧场",
+      "category": "文化娱乐",
+      "when": "2026-12-02",
+      "source": "东方演出网",
+      "sourceUrl": "https://www.df962388.com/news/461448.html",
+      "confidence": "ok",
+      "note": "温州印象城MEGA L3猛果剧场新剧场开业，12.2-12.6开业首周演出，12月1日起同步启动寻宝挑战和印象城餐饮赠票活动。",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "温州滨江万象城「流光绮旅」飘雪灯光大秀及盗墓笔记IP音乐剧巡游",
+      "mall": "wz",
+      "floor": "沿江广场3号门",
+      "category": "商场活动",
+      "when": "",
+      "source": "温州文旅微博",
+      "sourceUrl": "https://weibo.com/2/detail/5370560222598494?utm_source=travel",
+      "confidence": "pending",
+      "note": "滨江万象城沿江广场3号门举办飘雪灯光大秀与《盗墓笔记》IP音乐剧巡游，为鹿城周末夜游活动之一。",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "吉浙对口合作「通台携手 椒香四溢」推介会在台州青悦城举行",
+      "mall": "tzw",
+      "floor": "—",
+      "category": "商场活动",
+      "when": "2026-11-29",
+      "source": "望潮客户端",
+      "sourceUrl": "https://tzapp.taizhou.com.cn/webDetails/news?id=3780209&tenantId=64",
+      "confidence": "ok",
+      "note": "11月29日上午2026年吉浙对口合作宣传营销推广系列活动暨通化优质粮品推介会在椒江青悦城购物中心举行，设通化大米、鲜食玉米等展区，活动持续至11月30日。",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "第三届世界闽南语青年歌手大赛晋级赛12月1-3日在泉州中骏世界城外广场开唱",
+      "mall": "jj",
+      "floor": "外广场",
+      "category": "文化娱乐",
+      "when": "2026-12-01",
+      "source": "华人头条",
+      "sourceUrl": "https://www.52hrtt.com/dbnf/n/w/info/F1795777052197",
+      "confidence": "ok",
+      "note": "「海海人声·青春怒放」第三届世界闽南语青年歌手大赛晋级赛12月1日至3日在泉州中骏世界城外广场举行，39组选手参赛。",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "李与白",
+      "title": "李与白餐饮注册入驻义乌万达广场3F",
+      "mall": "yw",
+      "floor": "3F层3012AA号商铺",
+      "category": "餐饮",
+      "when": "",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8279425969",
+      "confidence": "pending",
+      "note": "义乌市李与白餐饮有限公司2026年11月9日成立，注册地址为义乌万达广场室内步行街3F层3012AA号商铺。",
+      "id": 1004
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "义乌天地FairyTown 3.0「极星小镇」11月27日晚亮灯启幕",
+      "mall": "yw",
+      "floor": "东广场",
+      "category": "商场活动",
+      "when": "2026-11-27",
+      "source": "cxwnet",
+      "sourceUrl": "http://hubei.cxwnet.cc/m/view.php?aid=35601",
+      "confidence": "ok",
+      "note": "11月27日晚义乌天地FairyTown 3.0极星小镇启幕，东广场巨型蝴蝶结极星圣诞树与全域主题装置同步亮灯，圣诞季首个周末客流逼近开业以来单日峰值。",
+      "id": 1005
     }
   ]
 };
