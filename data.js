@@ -5,71 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-01 11:08";
+window.UPDATED_AT = "2026-12-02 11:16";
 
 window.DATA = {
-  "2026-11-25": [
-    {
-      "type": "open",
-      "subtype": "open",
-      "brand": "溯本、三年七班、无燎、京龄等6家",
-      "title": "平潭吾悦广场11月六家新店集中开业，含3家平潭首店及京龄福建首店",
-      "mall": "pt",
-      "floor": "—",
-      "category": "零售/餐饮/美业",
-      "when": "2026-11-23",
-      "source": "华声在线",
-      "sourceUrl": "https://www.voc.com.cn/news/202611/34337348.html",
-      "confidence": "ok",
-      "note": "11月集中亮相，含潮流女装、新中式旗袍、美发美业、国货大健康、特色餐饮等业态",
-      "id": 1000
-    },
-    {
-      "type": "activity",
-      "subtype": "",
-      "brand": "",
-      "title": "路桥吾悦广场拥军市集，建设银行路桥支行现场开展金融宣传",
-      "mall": "lq",
-      "floor": "小圆厅",
-      "category": "活动",
-      "when": "2026-11-24",
-      "source": "搜狐",
-      "sourceUrl": "https://www.sohu.com/a/1105540223_120098849",
-      "confidence": "ok",
-      "note": "依托路桥吾悦广场拥军市集活动契机开展存款保险等宣传",
-      "id": 1001
-    },
-    {
-      "type": "activity",
-      "subtype": "",
-      "brand": "",
-      "title": "义乌半程马拉松期间吾悦广场等商圈商户凭号码布提供餐饮优惠",
-      "mall": "yw",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-11-22",
-      "source": "什么值得买",
-      "sourceUrl": "https://post.smzdm.com/p/ae65zzq4/",
-      "confidence": "ok",
-      "note": "义乌半马11月22日开跑，餐饮优惠覆盖吾悦等商圈，含SEESAW COFFEE、DAIRY QUEEN等品牌",
-      "id": 1002
-    },
-    {
-      "type": "comp",
-      "subtype": "close",
-      "brand": "金逸影城",
-      "title": "金逸影城杭州天虹店公告2027年1月1日停止营业",
-      "mall": "zz",
-      "floor": "—",
-      "category": "影院",
-      "when": "2027-01-01",
-      "source": "新浪财经",
-      "sourceUrl": "https://finance.sina.com.cn/wm/2026-11-24/doc-inizuxve5216589.shtml",
-      "confidence": "ok",
-      "note": "因租赁期截止停业，会员卡可在全国金逸直营门店使用",
-      "id": 1004
-    }
-  ],
   "2026-11-26": [
     {
       "type": "activity",
@@ -710,6 +648,53 @@ window.DATA = {
       "confidence": "ok",
       "note": "11月27日晚义乌天地FairyTown 3.0极星小镇启幕，东广场巨型蝴蝶结极星圣诞树与全域主题装置同步亮灯，圣诞季首个周末客流逼近开业以来单日峰值。",
       "id": 1005
+    }
+  ],
+  "2026-12-02": [
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "",
+      "title": "路桥义工12·5国际志愿者日活动12月4日在吾悦广场开展义诊义剪",
+      "mall": "lq",
+      "floor": "—",
+      "category": "商场活动",
+      "when": "2026-12-04",
+      "source": "路桥义工",
+      "sourceUrl": "http://lqcsyg.com/huodong_view.asp?id=3330",
+      "confidence": "ok",
+      "note": "12月4日下午2:20-4点在吾悦广场开展义诊、义剪、配钥匙等志愿服务",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "义乌之心举办市青少年宫建宫40周年快闪活动11月28-29日",
+      "mall": "yw",
+      "floor": "—",
+      "category": "竞品活动",
+      "when": "2026-11-28",
+      "source": "义乌市青少年宫",
+      "sourceUrl": "https://mp.weixin.qq.com/s/qnoJPef0HbNPKRwSiIRxjg",
+      "confidence": "ok",
+      "note": "「四秩拨浪·童耀义乌」四十周年快闪落地义乌之心，含时光走廊、成果展、才艺展演",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "晋江宝龙广场14家品牌为晋马跑友推出专属优惠12月4-6日",
+      "mall": "jj",
+      "floor": "—",
+      "category": "竞品活动",
+      "when": "2026-12-04",
+      "source": "晋江经济报",
+      "sourceUrl": "https://jjjjb.fjdaily.com/pc/con/202612/02/content_582229.html",
+      "confidence": "ok",
+      "note": "凭晋江马拉松参赛号码牌可享大丰收满188减50、匠和风9折等优惠",
+      "id": 1002
     }
   ]
 };
