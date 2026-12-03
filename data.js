@@ -5,146 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-02 11:16";
+window.UPDATED_AT = "2026-12-03 11:29";
 
 window.DATA = {
-  "2026-11-26": [
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "魏牌",
-      "title": "魏牌温州吾悦广场零售中心11月开展高山/V8X购车促销活动",
-      "mall": "wz",
-      "floor": "一层1075、1076号",
-      "category": "汽车",
-      "when": "2026-11-20",
-      "source": "易车",
-      "sourceUrl": "https://dealer.yiche.com/100250790/news/202611/1503628236.html",
-      "confidence": "ok",
-      "note": "门店促销活动，非新店",
-      "id": 1000
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "瑞安好声音",
-      "title": "瑞安好声音「五进」活动11月28日走进瑞安吾悦广场",
-      "mall": "ra",
-      "floor": "—",
-      "category": "大型活动",
-      "when": "2026-11-28",
-      "source": "瑞安日报",
-      "sourceUrl": "http://www.rarb.cn/html/2026-11/25/content_587317.htm",
-      "confidence": "ok",
-      "note": "自由声场·吾悦开唱主题活动",
-      "id": 1001
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "启境",
-      "title": "启境温州瑞安吾悦广场店开展GT7置换促销",
-      "mall": "ra",
-      "floor": "一层1022-1号",
-      "category": "汽车",
-      "when": "2026-11-25",
-      "source": "易车",
-      "sourceUrl": "https://dealer.yiche.com/100267809/news/202611/1506091415/185771.html",
-      "confidence": "ok",
-      "note": "门店促销活动",
-      "id": 1002
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "小鹏",
-      "title": "小鹏衢州吾悦广场店开展P7/MONA M03/G7购车促销",
-      "mall": "qz",
-      "floor": "1幢153-21号",
-      "category": "汽车",
-      "when": "2026-11-23",
-      "source": "易车",
-      "sourceUrl": "https://dealer.yiche.com/100258220/news/202611/1505017251/187756.html",
-      "confidence": "ok",
-      "note": "门店促销活动",
-      "id": 1003
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "比亚迪",
-      "title": "比亚迪王朝义乌迪远店（义乌吾悦广场商超店）开展秦L置换促销",
-      "mall": "yw",
-      "floor": "一楼1033铺位",
-      "category": "汽车",
-      "when": "2026-11-26",
-      "source": "易车",
-      "sourceUrl": "https://dealer.yiche.com/100058898/news/202611/1506489675.html",
-      "confidence": "ok",
-      "note": "门店促销活动",
-      "id": 1004
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "魏牌",
-      "title": "魏牌漳州吾悦广场零售中心开展高山/新摩卡Hi4购车促销",
-      "mall": "zz",
-      "floor": "一楼1030、1031",
-      "category": "汽车",
-      "when": "2026-11-23",
-      "source": "易车",
-      "sourceUrl": "https://dealer.yiche.com/100250794/news/202611/1505123899.html",
-      "confidence": "ok",
-      "note": "门店促销活动",
-      "id": 1005
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "腾势",
-      "title": "漳州吾悦广场腾势体验店开展Z9S/Z9GT/N9/N8购车促销",
-      "mall": "zz",
-      "floor": "S1幢125室",
-      "category": "汽车",
-      "when": "2026-11-23",
-      "source": "汽车之家",
-      "sourceUrl": "http://dealer.autohome.com.cn/2233578/news_1590535838.html",
-      "confidence": "ok",
-      "note": "门店促销活动",
-      "id": 1006
-    },
-    {
-      "type": "comp",
-      "subtype": "open",
-      "brand": "滨寿司",
-      "title": "滨寿司台州椒江银泰城店11月12日开业",
-      "mall": "lq",
-      "floor": "五楼",
-      "category": "餐饮",
-      "when": "2026-11-12",
-      "source": "今日头条",
-      "sourceUrl": "https://www.toutiao.com/article/7711981159521075731/",
-      "confidence": "ok",
-      "note": "竞品银泰城（椒江）新店，开业十多天",
-      "id": 1007
-    },
-    {
-      "type": "comp",
-      "subtype": "open",
-      "brand": "极狐",
-      "title": "极狐温州瑞安新湖银泰城店开展阿尔法T5/S5/贝塔S3促销",
-      "mall": "ra",
-      "floor": "L102/L103A",
-      "category": "汽车",
-      "when": "2026-11-25",
-      "source": "汽车之家",
-      "sourceUrl": "https://dealer.autohome.com.cn/2247068/news_1591182734.html",
-      "confidence": "ok",
-      "note": "竞品新湖银泰城门店促销活动",
-      "id": 1008
-    }
-  ],
   "2026-11-27": [
     {
       "type": "activity",
@@ -695,6 +558,98 @@ window.DATA = {
       "confidence": "ok",
       "note": "凭晋江马拉松参赛号码牌可享大丰收满188减50、匠和风9折等优惠",
       "id": 1002
+    }
+  ],
+  "2026-12-03": [
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "猛果喜剧",
+      "title": "猛果喜剧旗舰店12月1日在温州印象城MEGA 3楼正式开业",
+      "mall": "wz",
+      "floor": "L3",
+      "category": "文娱",
+      "when": "2026-12-01",
+      "source": "掌上温州客户端",
+      "sourceUrl": "https://wap.wendu.cn/article/id/623265",
+      "confidence": "ok",
+      "note": "猛果喜剧全新升级旗舰剧场，位于温州印象城MEGA购物中心3楼，12月1日正式开业，剧场空间、舞台设备与演出内容同步焕新。",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "印象城MEGA",
+      "title": "温州印象城MEGA滨水街区机器人机器狗组队夜巡",
+      "mall": "wz",
+      "floor": "—",
+      "category": "商圈运营",
+      "when": "2026-11-26",
+      "source": "掌上鹿城客户端",
+      "sourceUrl": "https://www.66wz.com/wendu/system/2026/11/30/105881060.shtml",
+      "confidence": "ok",
+      "note": "11月26日晚，南汇街道印象城滨水街区、惠民大排档等地夜市摊位有序铺开，人形机器人带机器狗在商铺、步道间穿梭巡逻。",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "义乌之心",
+      "title": "义乌市青少年宫建宫40周年快闪活动11月28-29日落地义乌之心",
+      "mall": "yw",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-11-29",
+      "source": "中国义乌网·义乌商报",
+      "sourceUrl": "http://news.zgyww.cn/system/2026/12/02/010310638.shtml",
+      "confidence": "ok",
+      "note": "「四秩拨浪·童耀义乌」市青少年宫建宫40周年线下快闪活动在义乌之心举办，设时光影像展、才艺展演、互动闯关等板块，11月29日落幕。",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "芗城万达广场",
+      "title": "芗城万达广场11月27日举办「为民解忧 综治中心在行动」主题宣传活动",
+      "mall": "zz",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-11-27",
+      "source": "芗城晴空",
+      "sourceUrl": "https://mp.weixin.qq.com/s/MoY4XElwQ9kHG4_HdakB4g",
+      "confidence": "ok",
+      "note": "11月27日由芗城区委政法委、芝山街道联合主办的主题宣传活动在芗城万达广场举行。",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "泰业广场",
+      "title": "台州市黄岩君瑞餐饮店注册于泰业广场商铺",
+      "mall": "hy",
+      "floor": "3007B、3008号",
+      "category": "餐饮",
+      "when": "",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/6052435938",
+      "confidence": "pending",
+      "note": "工商信息显示台州市黄岩君瑞餐饮店注册地址为黄岩区新前街道世纪大道378号泰业广场商铺3007B、3008号，成立日期2023-04-14，非近期新事件。",
+      "id": 1004
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "中盛城市广场",
+      "title": "台州市路桥宝爷小吃店注册于中盛城市广场北区地下室",
+      "mall": "lq",
+      "floor": "B1",
+      "category": "餐饮",
+      "when": "",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/7237691123",
+      "confidence": "pending",
+      "note": "工商信息显示台州市路桥宝爷小吃店注册地址为路桥区银座街508号中盛城市广场北区地下室商业11-B1C011-020-37，成立日期2024-09-30，非近期新事件。",
+      "id": 1005
     }
   ]
 };
