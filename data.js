@@ -5,71 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-06 10:09";
+window.UPDATED_AT = "2026-12-07 10:16";
 
 window.DATA = {
-  "2026-11-30": [
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "青悦城",
-      "title": "2026吉浙对口合作推介会暨「通台携手 椒香四溢」活动在台州青悦城举行",
-      "mall": "tzw",
-      "floor": "—",
-      "category": "商场活动",
-      "when": "2026-11-29",
-      "source": "台州发布",
-      "sourceUrl": "https://tzapp.taizhou.com.cn/webDetails/news?id=3780209&tenantId=64",
-      "confidence": "ok",
-      "note": "11月29日上午在椒江区青悦城购物中心举办通化大米、鲜食玉米等展销推介，活动持续至11月30日。",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "芗城万达广场",
-      "title": "芗城万达外广场举办「为民解忧，综治中心在行动」平安建设主题活动",
-      "mall": "zz",
-      "floor": "外广场",
-      "category": "商场活动",
-      "when": "2026-11-27",
-      "source": "闽南日报",
-      "sourceUrl": "http://www.zzxww.com/pc/content/202611/30/content_190199.html",
-      "confidence": "ok",
-      "note": "11月27日晚芗城区委政法委等单位在芗城万达外广场举办集中宣传与专题晚会融合的平安建设主题活动。",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "泉州晋江万达广场",
-      "title": "金云鹤2026生日应援大屏投放落地泉州晋江万达广场",
-      "mall": "jj",
-      "floor": "—",
-      "category": "商场活动",
-      "when": "2026-11-29",
-      "source": "新浪微博",
-      "sourceUrl": "https://weibo.com/2/detail/5369926246470216?utm_source=star",
-      "confidence": "ok",
-      "note": "11月29日10:00-22:00在晋江万达广场大屏轮播投放粉丝应援内容。",
-      "id": 1002
-    },
-    {
-      "type": "comp",
-      "subtype": "risk",
-      "brand": "中骏世界城",
-      "title": "中骏集团将三座中骏世界城作价10.6亿元售予中骏商管抵偿关联欠款",
-      "mall": "jj",
-      "floor": "—",
-      "category": "商业运营",
-      "when": "",
-      "source": "晋江经济报",
-      "sourceUrl": "https://www.toutiao.com/article/7712706113505968666/?wid=1795754431015",
-      "confidence": "pending",
-      "note": "报道提及中骏集团以三座中骏世界城作价10.6亿元售予中骏商管、抵偿关联欠款，被视为重资产模式承压注脚。",
-      "id": 1003
-    }
-  ],
   "2026-12-01": [
     {
       "type": "comp",
@@ -603,6 +541,53 @@ window.DATA = {
       "confidence": "ok",
       "note": "11月27日盒马鲜生温州世贸银泰店开门迎客，为温州市第三家盒马鲜生、五马-大南老牌商圈首家。",
       "id": 1007
+    }
+  ],
+  "2026-12-07": [
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "",
+      "title": "瑞安吾悦广场举办「12·4」国家宪法日暨「宪法与浙江」主题宣传月集中法治宣传活动",
+      "mall": "ra",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-04",
+      "source": "瑞安日报",
+      "sourceUrl": "http://www.rarb.cn/html/2026-12/07/content_692721.htm",
+      "confidence": "ok",
+      "note": "12月4日瑞安市国家宪法日集中法治宣传活动在新城控股瑞安吾悦广场举行，现场同步开展公积金政策宣传。",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "漳州碧湖万达影城开启《复仇者联盟5》IMAX预售（12月16日上映）",
+      "mall": "zz",
+      "floor": "4F",
+      "category": "影院活动",
+      "when": "2026-12-03",
+      "source": "微博",
+      "sourceUrl": "https://weibo.com/2/detail/5372455543641970?utm_source=movie",
+      "confidence": "ok",
+      "note": "漳州碧湖万达广场4F万达影城开启IMAX《复仇者联盟5》预售，影片12月16日内地上映。",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "change",
+      "brand": "",
+      "title": "路桥区披露南官新天地外围增设9处实时车位停车指示标识",
+      "mall": "lq",
+      "floor": "—",
+      "category": "配套优化",
+      "when": "",
+      "source": "路桥区政府",
+      "sourceUrl": "http://www.luqiao.gov.cn/col/col1229304852/art/2026/art_db16cab4ff604212977f49bda3d6fab9.html",
+      "confidence": "pending",
+      "note": "路桥区政协提案答复披露，在南官新天地外围增设9处含实时车位数据的停车指示标识，节假日引导车辆分流停放。",
+      "id": 1002
     }
   ]
 };
