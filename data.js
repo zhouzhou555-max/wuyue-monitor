@@ -5,56 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-08 10:20";
+window.UPDATED_AT = "2026-12-09 10:19";
 
 window.DATA = {
-  "2026-12-02": [
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "",
-      "title": "路桥义工12·5国际志愿者日活动12月4日在吾悦广场开展义诊义剪",
-      "mall": "lq",
-      "floor": "—",
-      "category": "商场活动",
-      "when": "2026-12-04",
-      "source": "路桥义工",
-      "sourceUrl": "http://lqcsyg.com/huodong_view.asp?id=3330",
-      "confidence": "ok",
-      "note": "12月4日下午2:20-4点在吾悦广场开展义诊、义剪、配钥匙等志愿服务",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "义乌之心举办市青少年宫建宫40周年快闪活动11月28-29日",
-      "mall": "yw",
-      "floor": "—",
-      "category": "竞品活动",
-      "when": "2026-11-28",
-      "source": "义乌市青少年宫",
-      "sourceUrl": "https://mp.weixin.qq.com/s/qnoJPef0HbNPKRwSiIRxjg",
-      "confidence": "ok",
-      "note": "「四秩拨浪·童耀义乌」四十周年快闪落地义乌之心，含时光走廊、成果展、才艺展演",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "晋江宝龙广场14家品牌为晋马跑友推出专属优惠12月4-6日",
-      "mall": "jj",
-      "floor": "—",
-      "category": "竞品活动",
-      "when": "2026-12-04",
-      "source": "晋江经济报",
-      "sourceUrl": "https://jjjjb.fjdaily.com/pc/con/202612/02/content_582229.html",
-      "confidence": "ok",
-      "note": "凭晋江马拉松参赛号码牌可享大丰收满188减50、匠和风9折等优惠",
-      "id": 1002
-    }
-  ],
   "2026-12-03": [
     {
       "type": "comp",
@@ -663,6 +616,53 @@ window.DATA = {
       "confidence": "pending",
       "note": "热气饼店从泉州首店爆红、晋江商圈接连开店，到多城集中撤店，一周关7店。",
       "id": 1010
+    }
+  ],
+  "2026-12-09": [
+    {
+      "type": "comp",
+      "subtype": "risk",
+      "brand": "",
+      "title": "椒江区商务局函复称椒江银泰城存在周边人气不足、业态老旧问题",
+      "mall": "lq",
+      "floor": "—",
+      "category": "政府文件",
+      "when": "2026-12-08",
+      "source": "台州市椒江区人民政府",
+      "sourceUrl": "http://www.jj.gov.cn/col/col1229455437/art/2026/art_7c9924a6316c4cfe9f2ac84f77149b6e.html",
+      "confidence": "ok",
+      "note": "区商务局就优化椒江银泰城业态布局提案作主办意见答复，提及经多次业态调整升级仍存在人气不足、业态老旧",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "台州宝龙城「钱炙火锅」被投诉油烟直排",
+      "mall": "tzw",
+      "floor": "—",
+      "category": "投诉",
+      "when": "2026-12-08",
+      "source": "19楼",
+      "sourceUrl": "https://taizhou.19lou.com/forum-827-thread-46511796728413693-showthread-52234493-puid-52234493-1-1.html",
+      "confidence": "pending",
+      "note": "网友发帖称椒江宝龙城钱炙火锅店为省电不开油烟净化装置直接偷排，影响周边小区",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "义乌万达广场3F新注册李与白餐饮公司",
+      "mall": "yw",
+      "floor": "3F",
+      "category": "餐饮",
+      "when": "2026-11-09",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8279425969",
+      "confidence": "pending",
+      "note": "义乌市李与白餐饮有限公司注册于义乌万达广场室内步行街3F层3012AA号商铺，成立日期2026-11-09",
+      "id": 1002
     }
   ]
 };
