@@ -5,101 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-09 10:19";
+window.UPDATED_AT = "2026-12-10 10:48";
 
 window.DATA = {
-  "2026-12-03": [
-    {
-      "type": "comp",
-      "subtype": "open",
-      "brand": "猛果喜剧",
-      "title": "猛果喜剧旗舰店12月1日在温州印象城MEGA 3楼正式开业",
-      "mall": "wz",
-      "floor": "L3",
-      "category": "文娱",
-      "when": "2026-12-01",
-      "source": "掌上温州客户端",
-      "sourceUrl": "https://wap.wendu.cn/article/id/623265",
-      "confidence": "ok",
-      "note": "猛果喜剧全新升级旗舰剧场，位于温州印象城MEGA购物中心3楼，12月1日正式开业，剧场空间、舞台设备与演出内容同步焕新。",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "印象城MEGA",
-      "title": "温州印象城MEGA滨水街区机器人机器狗组队夜巡",
-      "mall": "wz",
-      "floor": "—",
-      "category": "商圈运营",
-      "when": "2026-11-26",
-      "source": "掌上鹿城客户端",
-      "sourceUrl": "https://www.66wz.com/wendu/system/2026/11/30/105881060.shtml",
-      "confidence": "ok",
-      "note": "11月26日晚，南汇街道印象城滨水街区、惠民大排档等地夜市摊位有序铺开，人形机器人带机器狗在商铺、步道间穿梭巡逻。",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "义乌之心",
-      "title": "义乌市青少年宫建宫40周年快闪活动11月28-29日落地义乌之心",
-      "mall": "yw",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-11-29",
-      "source": "中国义乌网·义乌商报",
-      "sourceUrl": "http://news.zgyww.cn/system/2026/12/02/010310638.shtml",
-      "confidence": "ok",
-      "note": "「四秩拨浪·童耀义乌」市青少年宫建宫40周年线下快闪活动在义乌之心举办，设时光影像展、才艺展演、互动闯关等板块，11月29日落幕。",
-      "id": 1002
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "芗城万达广场",
-      "title": "芗城万达广场11月27日举办「为民解忧 综治中心在行动」主题宣传活动",
-      "mall": "zz",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-11-27",
-      "source": "芗城晴空",
-      "sourceUrl": "https://mp.weixin.qq.com/s/MoY4XElwQ9kHG4_HdakB4g",
-      "confidence": "ok",
-      "note": "11月27日由芗城区委政法委、芝山街道联合主办的主题宣传活动在芗城万达广场举行。",
-      "id": 1003
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "泰业广场",
-      "title": "台州市黄岩君瑞餐饮店注册于泰业广场商铺",
-      "mall": "hy",
-      "floor": "3007B、3008号",
-      "category": "餐饮",
-      "when": "",
-      "source": "天眼查",
-      "sourceUrl": "https://www.tianyancha.com/company/6052435938",
-      "confidence": "pending",
-      "note": "工商信息显示台州市黄岩君瑞餐饮店注册地址为黄岩区新前街道世纪大道378号泰业广场商铺3007B、3008号，成立日期2023-04-14，非近期新事件。",
-      "id": 1004
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "中盛城市广场",
-      "title": "台州市路桥宝爷小吃店注册于中盛城市广场北区地下室",
-      "mall": "lq",
-      "floor": "B1",
-      "category": "餐饮",
-      "when": "",
-      "source": "天眼查",
-      "sourceUrl": "https://www.tianyancha.com/company/7237691123",
-      "confidence": "pending",
-      "note": "工商信息显示台州市路桥宝爷小吃店注册地址为路桥区银座街508号中盛城市广场北区地下室商业11-B1C011-020-37，成立日期2024-09-30，非近期新事件。",
-      "id": 1005
-    }
-  ],
   "2026-12-05": [
     {
       "type": "comp",
@@ -663,6 +571,143 @@ window.DATA = {
       "confidence": "pending",
       "note": "义乌市李与白餐饮有限公司注册于义乌万达广场室内步行街3F层3012AA号商铺，成立日期2026-11-09",
       "id": 1002
+    }
+  ],
+  "2026-12-10": [
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "",
+      "title": "路桥吾悦广场12月4日举办「志愿同心·益路同行」社志融合项目展演",
+      "mall": "lq",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-04",
+      "source": "路桥新闻网",
+      "sourceUrl": "https://luqiao.zjol.com.cn/luqiao/system/2026/12/07/035349324.shtml",
+      "confidence": "ok",
+      "note": "义诊、义剪、小家电维修、反诈宣传等十余个便民摊位同步铺开",
+      "id": 1000
+    },
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "上影国际影城",
+      "title": "平潭吾悦广场上影国际影城举办无障碍包容社会主题观影活动",
+      "mall": "pt",
+      "floor": "—",
+      "category": "活动",
+      "when": "",
+      "source": "平潭网",
+      "sourceUrl": "https://www.ptnet.cn/a/2026-12/10/content_2137980.html",
+      "confidence": "ok",
+      "note": "以「践行公约精神 共建无障碍包容社会」为主题的观影活动在平潭吾悦广场上影国际影城举办",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "超盒算NB",
+      "title": "盒马旗下超盒算NB椒江城东中城广场店12月11日开业",
+      "mall": "lq",
+      "floor": "1楼",
+      "category": "超市",
+      "when": "2026-12-11",
+      "source": "今日头条",
+      "sourceUrl": "https://www.toutiao.com/article/7717233159678476834/?wid=1796808639990",
+      "confidence": "ok",
+      "note": "位于中城广场1楼，定位折扣店，12月11日正式营业",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "台州市商务局在路桥中盛城市广场开展商贸领域消防演练暨专题培训",
+      "mall": "lq",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-03",
+      "source": "台州市商务局",
+      "sourceUrl": "https://swj.zjtz.gov.cn/col/col1229043576/art/2026/art_dbe0fca1df9a4acaa6ca7e3c6054d622.html",
+      "confidence": "ok",
+      "note": "12月3日台州市商务局联合路桥区商务局在中盛城市广场组织消防安全应急演练暨专题培训",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "万达影城",
+      "title": "台州经开万达广场万达影城入选王俊凯演唱会电影「潮汐引力城」点映影城",
+      "mall": "tzw",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-10",
+      "source": "微博",
+      "sourceUrl": "https://weibo.com/2/detail/5373530688719117?utm_source=star",
+      "confidence": "ok",
+      "note": "12月10日-11日点映，台州万达广场店在100家「潮汐引力城」影城清单内",
+      "id": 1004
+    },
+    {
+      "type": "comp",
+      "subtype": "change",
+      "brand": "",
+      "title": "衢州万达广场冬装销售遇冷，商家提前启动打折促销",
+      "mall": "qz",
+      "floor": "—",
+      "category": "调改",
+      "when": "",
+      "source": "衢州日报",
+      "sourceUrl": "https://qzrb.qz828.com/html/2026-12/08/content_15614_4086197.htm",
+      "confidence": "ok",
+      "note": "记者走访衢州万达广场、东方商厦及中河沿服装店，厚款冬装销售不畅，商家提前打折消化库存",
+      "id": 1005
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "万达影城",
+      "title": "漳州碧湖万达影城开启王俊凯演唱会电影12.10-12.11限量点映",
+      "mall": "zz",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-10",
+      "source": "微博",
+      "sourceUrl": "https://weibo.com/2/detail/5374150092785113?utm_source=star",
+      "confidence": "ok",
+      "note": "12月10日-11日限量点映，12月12日全国影院正式上映",
+      "id": 1006
+    },
+    {
+      "type": "comp",
+      "subtype": "risk",
+      "brand": "",
+      "title": "中骏商管披露泉州中骏世界城控制权已交出",
+      "mall": "jj",
+      "floor": "—",
+      "category": "风险",
+      "when": "",
+      "source": "搜狐",
+      "sourceUrl": "https://biznews.sohu.com/a/1111855088_122287204?scm=10008.1476_13-1476_13-88_88.0-0.0-1-0-0-0.0&spm=smpc.content.fspic.1.1796709548344ZwsIGkj",
+      "confidence": "pending",
+      "note": "报道称泉州成熟的中骏世界城已把控制权交出，中骏福州世界城由陆家嘴信托接手99%股份",
+      "id": 1007
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "第三届世界闽南语青年歌手大赛总决赛12月8日在泉州大剧院落幕",
+      "mall": "jj",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-08",
+      "source": "华人头条",
+      "sourceUrl": "http://www.52hrtt.com/df/n/w/info/F1796611757000",
+      "confidence": "ok",
+      "note": "12月1日至3日三场晋级赛在丰泽城东中骏世界城举办，12月8日总决赛在泉州大剧院落幕",
+      "id": 1008
     }
   ]
 };
