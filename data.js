@@ -5,7 +5,7 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-10 10:48";
+window.UPDATED_AT = "2026-12-11 10:44";
 
 window.DATA = {
   "2026-12-05": [
@@ -707,6 +707,143 @@ window.DATA = {
       "sourceUrl": "http://www.52hrtt.com/df/n/w/info/F1796611757000",
       "confidence": "ok",
       "note": "12月1日至3日三场晋级赛在丰泽城东中骏世界城举办，12月8日总决赛在泉州大剧院落幕",
+      "id": 1008
+    }
+  ],
+  "2026-12-11": [
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "盒马鲜生",
+      "title": "盒马鲜生温州印象城MEGA店接替原Ole铺位，计划明年1月春节前营业",
+      "mall": "wz",
+      "floor": "—",
+      "category": "超市",
+      "when": "",
+      "source": "网易号·大永强",
+      "sourceUrl": "https://m.163.com/dy/article/LDPM0HEE0534UO9X.html",
+      "confidence": "pending",
+      "note": "盒马鲜生温州印象城MEGA店已开始装修，接的是此前闭店的Ole铺位，计划明年1月、赶在春节前营业。",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "宝龙城",
+      "title": "首届巧克力节12月10-13日登陆椒江宝龙城，100多个品牌齐聚",
+      "mall": "tzw",
+      "floor": "宝龙商业街",
+      "category": "市集活动",
+      "when": "2026-12-10",
+      "source": "椒江发布（齐鲁网转载）",
+      "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzUzMzY4MQ.html",
+      "confidence": "ok",
+      "note": "12月10日至13日首届巧克力节在椒江宝龙城举办，100多个品牌参与；13日17时宝龙商业街5号门外举办歌友会。",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "餐饮",
+      "title": "厦门盛铭福餐饮漳州碧湖万达分公司注册成立",
+      "mall": "zz",
+      "floor": "D318",
+      "category": "餐饮",
+      "when": "2026-11-12",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8282835132",
+      "confidence": "pending",
+      "note": "厦门市盛铭福餐饮有限公司漳州碧湖万达分公司2026年11月12日成立，注册地址为碧湖万达广场A1地块商场D318号。",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "餐饮",
+      "title": "杭州财米餐饮瑞安新湖银泰店注册开业",
+      "mall": "ra",
+      "floor": "B122",
+      "category": "餐饮",
+      "when": "2026-11-13",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8284190071",
+      "confidence": "pending",
+      "note": "杭州财米餐饮管理有限公司瑞安新湖银泰店2026年11月13日成立，注册地址新湖银泰城B122。",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "新湖银泰城",
+      "title": "瑞安金秋消费季暨老字号焕新系列活动落地新湖银泰城核心商圈",
+      "mall": "ra",
+      "floor": "—",
+      "category": "商圈活动",
+      "when": "",
+      "source": "温州日报",
+      "sourceUrl": "https://www.66wz.com/wzrb/system/2026/12/11/105887620.shtml",
+      "confidence": "ok",
+      "note": "建行瑞安支行9月至11月连续第二年承办瑞安市金秋消费季暨老字号焕新系列活动，落地新湖银泰城核心商圈，涵盖老字号商贸、特色餐饮、汽车、家电家居等十大消费场景。",
+      "id": 1004
+    },
+    {
+      "type": "activity",
+      "subtype": "event",
+      "brand": "晋江吾悦广场",
+      "title": "晋江经济报亲子驿站组织幼儿走进晋江吾悦广场星轶影城观影",
+      "mall": "jj",
+      "floor": "星轶影城",
+      "category": "亲子活动",
+      "when": "2026-12-11",
+      "source": "晋江经济报",
+      "sourceUrl": "https://jjjjb.fjdaily.com/pc/con/202612/11/content_584364.html",
+      "confidence": "ok",
+      "note": "上周末晋江经济报亲子驿站组织多所幼儿园部分幼儿走进晋江市吾悦广场星轶影城开展观影活动。",
+      "id": 1005
+    },
+    {
+      "type": "open",
+      "subtype": "open",
+      "brand": "上海文仟玲贸易有限公司",
+      "title": "上海文仟玲贸易温州龙湾第一分公司在温州吾悦广场注册成立",
+      "mall": "wz",
+      "floor": "1036、1037",
+      "category": "零售",
+      "when": "2026-11-16",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8286656453",
+      "confidence": "pending",
+      "note": "上海文仟玲贸易有限公司温州龙湾第一分公司2026年11月16日成立，注册地址为龙湾区上江路150号吾悦广场1036、1037商铺。",
+      "id": 1006
+    },
+    {
+      "type": "open",
+      "subtype": "open",
+      "brand": "悦莳鲜",
+      "title": "玉环悦莳鲜食品有限公司在玉环吾悦广场注册成立",
+      "mall": "yh",
+      "floor": "第一层1032、1033",
+      "category": "食品零售",
+      "when": "2026-10-29",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8266979013",
+      "confidence": "pending",
+      "note": "玉环悦莳鲜食品有限公司2026年10月29日成立，注册地址含玉环吾悦广场A145、A249、A301、A401、B136、B241、B301、B401号及第一层1032、1033商铺。",
+      "id": 1007
+    },
+    {
+      "type": "open",
+      "subtype": "open",
+      "brand": "鸿琰酒吧",
+      "title": "义乌市鸿琰酒吧在义乌吾悦广场注册成立",
+      "mall": "yw",
+      "floor": "13幢202室",
+      "category": "酒吧",
+      "when": "2026-09-02",
+      "source": "天眼查",
+      "sourceUrl": "https://www.tianyancha.com/company/8197918723",
+      "confidence": "pending",
+      "note": "义乌市鸿琰酒吧（个体工商户）2026年9月2日成立，注册地址为义乌市江东街道吾悦广场13幢202室，经营酒吧服务。",
       "id": 1008
     }
   ]
