@@ -5,56 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-13 10:39";
+window.UPDATED_AT = "2026-12-14 10:52";
 
 window.DATA = {
-  "2026-12-07": [
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "",
-      "title": "瑞安吾悦广场举办「12·4」国家宪法日暨「宪法与浙江」主题宣传月集中法治宣传活动",
-      "mall": "ra",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-12-04",
-      "source": "瑞安日报",
-      "sourceUrl": "http://www.rarb.cn/html/2026-12/07/content_692721.htm",
-      "confidence": "ok",
-      "note": "12月4日瑞安市国家宪法日集中法治宣传活动在新城控股瑞安吾悦广场举行，现场同步开展公积金政策宣传。",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "漳州碧湖万达影城开启《复仇者联盟5》IMAX预售（12月16日上映）",
-      "mall": "zz",
-      "floor": "4F",
-      "category": "影院活动",
-      "when": "2026-12-03",
-      "source": "微博",
-      "sourceUrl": "https://weibo.com/2/detail/5372455543641970?utm_source=movie",
-      "confidence": "ok",
-      "note": "漳州碧湖万达广场4F万达影城开启IMAX《复仇者联盟5》预售，影片12月16日内地上映。",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "change",
-      "brand": "",
-      "title": "路桥区披露南官新天地外围增设9处实时车位停车指示标识",
-      "mall": "lq",
-      "floor": "—",
-      "category": "配套优化",
-      "when": "",
-      "source": "路桥区政府",
-      "sourceUrl": "http://www.luqiao.gov.cn/col/col1229304852/art/2026/art_db16cab4ff604212977f49bda3d6fab9.html",
-      "confidence": "pending",
-      "note": "路桥区政协提案答复披露，在南官新天地外围增设9处含实时车位数据的停车指示标识，节假日引导车辆分流停放。",
-      "id": 1002
-    }
-  ],
   "2026-12-08": [
     {
       "type": "activity",
@@ -935,6 +888,38 @@ window.DATA = {
       "confidence": "ok",
       "note": "100家「潮汐引力城」影城清单含漳州万达广场店，12月10日-11日限量点映。",
       "id": 1015
+    }
+  ],
+  "2026-12-14": [
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "报喜鸟",
+      "title": "报喜鸟西服公馆首店「喜悦专列」活动在温州万象城启幕，吴磊到场",
+      "mall": "wz",
+      "floor": "—",
+      "category": "品牌活动",
+      "when": "2026-12-12",
+      "source": "温州网",
+      "sourceUrl": "https://www.66wz.com/wendu/system/2026/12/12/105888552.shtml",
+      "confidence": "ok",
+      "note": "报喜鸟全球品牌代言人吴磊亲临现场与粉丝互动。",
+      "id": 1000
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "",
+      "title": "晋江SM国际广场1号门将举办第三届罗山年货嘉年华",
+      "mall": "jj",
+      "floor": "1号门",
+      "category": "市集活动",
+      "when": "2027-01-15",
+      "source": "晋江经济报",
+      "sourceUrl": "https://www.ijjnews.com/zygl/rdxw/2026-12-12/515857.shtml",
+      "confidence": "ok",
+      "note": "活动定于2027年1月15日至24日举办，预设近80个展位，已开放摊位报名。",
+      "id": 1001
     }
   ]
 };
