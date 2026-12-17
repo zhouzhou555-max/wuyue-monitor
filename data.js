@@ -5,193 +5,9 @@
          when(事件日期 YYYY-MM-DD，留空=进行中/近期) / source / sourceUrl / confidence / note
    type：open开店 / close闭店 / change调整 / activity活动 / comp竞品商场动态
    ============================================================ */
-window.UPDATED_AT = "2026-12-15 10:37";
+window.UPDATED_AT = "2026-12-17 09:47";
 
 window.DATA = {
-  "2026-12-09": [
-    {
-      "type": "comp",
-      "subtype": "risk",
-      "brand": "",
-      "title": "椒江区商务局函复称椒江银泰城存在周边人气不足、业态老旧问题",
-      "mall": "lq",
-      "floor": "—",
-      "category": "政府文件",
-      "when": "2026-12-08",
-      "source": "台州市椒江区人民政府",
-      "sourceUrl": "http://www.jj.gov.cn/col/col1229455437/art/2026/art_7c9924a6316c4cfe9f2ac84f77149b6e.html",
-      "confidence": "ok",
-      "note": "区商务局就优化椒江银泰城业态布局提案作主办意见答复，提及经多次业态调整升级仍存在人气不足、业态老旧",
-      "id": 1000
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "台州宝龙城「钱炙火锅」被投诉油烟直排",
-      "mall": "tzw",
-      "floor": "—",
-      "category": "投诉",
-      "when": "2026-12-08",
-      "source": "19楼",
-      "sourceUrl": "https://taizhou.19lou.com/forum-827-thread-46511796728413693-showthread-52234493-puid-52234493-1-1.html",
-      "confidence": "pending",
-      "note": "网友发帖称椒江宝龙城钱炙火锅店为省电不开油烟净化装置直接偷排，影响周边小区",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "义乌万达广场3F新注册李与白餐饮公司",
-      "mall": "yw",
-      "floor": "3F",
-      "category": "餐饮",
-      "when": "2026-11-09",
-      "source": "天眼查",
-      "sourceUrl": "https://www.tianyancha.com/company/8279425969",
-      "confidence": "pending",
-      "note": "义乌市李与白餐饮有限公司注册于义乌万达广场室内步行街3F层3012AA号商铺，成立日期2026-11-09",
-      "id": 1002
-    }
-  ],
-  "2026-12-10": [
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "",
-      "title": "路桥吾悦广场12月4日举办「志愿同心·益路同行」社志融合项目展演",
-      "mall": "lq",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-12-04",
-      "source": "路桥新闻网",
-      "sourceUrl": "https://luqiao.zjol.com.cn/luqiao/system/2026/12/07/035349324.shtml",
-      "confidence": "ok",
-      "note": "义诊、义剪、小家电维修、反诈宣传等十余个便民摊位同步铺开",
-      "id": 1000
-    },
-    {
-      "type": "activity",
-      "subtype": "event",
-      "brand": "上影国际影城",
-      "title": "平潭吾悦广场上影国际影城举办无障碍包容社会主题观影活动",
-      "mall": "pt",
-      "floor": "—",
-      "category": "活动",
-      "when": "",
-      "source": "平潭网",
-      "sourceUrl": "https://www.ptnet.cn/a/2026-12/10/content_2137980.html",
-      "confidence": "ok",
-      "note": "以「践行公约精神 共建无障碍包容社会」为主题的观影活动在平潭吾悦广场上影国际影城举办",
-      "id": 1001
-    },
-    {
-      "type": "comp",
-      "subtype": "open",
-      "brand": "超盒算NB",
-      "title": "盒马旗下超盒算NB椒江城东中城广场店12月11日开业",
-      "mall": "lq",
-      "floor": "1楼",
-      "category": "超市",
-      "when": "2026-12-11",
-      "source": "今日头条",
-      "sourceUrl": "https://www.toutiao.com/article/7717233159678476834/?wid=1796808639990",
-      "confidence": "ok",
-      "note": "位于中城广场1楼，定位折扣店，12月11日正式营业",
-      "id": 1002
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "台州市商务局在路桥中盛城市广场开展商贸领域消防演练暨专题培训",
-      "mall": "lq",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-12-03",
-      "source": "台州市商务局",
-      "sourceUrl": "https://swj.zjtz.gov.cn/col/col1229043576/art/2026/art_dbe0fca1df9a4acaa6ca7e3c6054d622.html",
-      "confidence": "ok",
-      "note": "12月3日台州市商务局联合路桥区商务局在中盛城市广场组织消防安全应急演练暨专题培训",
-      "id": 1003
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "万达影城",
-      "title": "台州经开万达广场万达影城入选王俊凯演唱会电影「潮汐引力城」点映影城",
-      "mall": "tzw",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-12-10",
-      "source": "微博",
-      "sourceUrl": "https://weibo.com/2/detail/5373530688719117?utm_source=star",
-      "confidence": "ok",
-      "note": "12月10日-11日点映，台州万达广场店在100家「潮汐引力城」影城清单内",
-      "id": 1004
-    },
-    {
-      "type": "comp",
-      "subtype": "change",
-      "brand": "",
-      "title": "衢州万达广场冬装销售遇冷，商家提前启动打折促销",
-      "mall": "qz",
-      "floor": "—",
-      "category": "调改",
-      "when": "",
-      "source": "衢州日报",
-      "sourceUrl": "https://qzrb.qz828.com/html/2026-12/08/content_15614_4086197.htm",
-      "confidence": "ok",
-      "note": "记者走访衢州万达广场、东方商厦及中河沿服装店，厚款冬装销售不畅，商家提前打折消化库存",
-      "id": 1005
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "万达影城",
-      "title": "漳州碧湖万达影城开启王俊凯演唱会电影12.10-12.11限量点映",
-      "mall": "zz",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-12-10",
-      "source": "微博",
-      "sourceUrl": "https://weibo.com/2/detail/5374150092785113?utm_source=star",
-      "confidence": "ok",
-      "note": "12月10日-11日限量点映，12月12日全国影院正式上映",
-      "id": 1006
-    },
-    {
-      "type": "comp",
-      "subtype": "risk",
-      "brand": "",
-      "title": "中骏商管披露泉州中骏世界城控制权已交出",
-      "mall": "jj",
-      "floor": "—",
-      "category": "风险",
-      "when": "",
-      "source": "搜狐",
-      "sourceUrl": "https://biznews.sohu.com/a/1111855088_122287204?scm=10008.1476_13-1476_13-88_88.0-0.0-1-0-0-0.0&spm=smpc.content.fspic.1.1796709548344ZwsIGkj",
-      "confidence": "pending",
-      "note": "报道称泉州成熟的中骏世界城已把控制权交出，中骏福州世界城由陆家嘴信托接手99%股份",
-      "id": 1007
-    },
-    {
-      "type": "comp",
-      "subtype": "event",
-      "brand": "",
-      "title": "第三届世界闽南语青年歌手大赛总决赛12月8日在泉州大剧院落幕",
-      "mall": "jj",
-      "floor": "—",
-      "category": "活动",
-      "when": "2026-12-08",
-      "source": "华人头条",
-      "sourceUrl": "http://www.52hrtt.com/df/n/w/info/F1796611757000",
-      "confidence": "ok",
-      "note": "12月1日至3日三场晋级赛在丰泽城东中骏世界城举办，12月8日总决赛在泉州大剧院落幕",
-      "id": 1008
-    }
-  ],
   "2026-12-11": [
     {
       "type": "comp",
@@ -845,6 +661,83 @@ window.DATA = {
       "confidence": "ok",
       "note": "100家潮汐引力城影城清单含漳州万达广场店，12月10-11日限量点映。",
       "id": 1005
+    }
+  ],
+  "2026-12-17": [
+    {
+      "type": "close",
+      "subtype": "close",
+      "brand": "黑眼熊寿司",
+      "title": "瑞安吾悦广场黑眼熊寿司贴出转让告示，疑似闭店",
+      "mall": "ra",
+      "floor": "扶梯旁",
+      "category": "餐饮",
+      "when": "",
+      "source": "温百君",
+      "sourceUrl": "https://www.163.com/dy/article/LEA2BO2S0545AOQT.html",
+      "confidence": "pending",
+      "note": "网友爆料该店上周仍在营业，本周店铺已贴转让告示。",
+      "id": 1000
+    },
+    {
+      "type": "activity",
+      "subtype": "",
+      "brand": "以旧换新促消费活动",
+      "title": "平潭吾悦广场一号门外广场举办以旧换新专场促消费活动",
+      "mall": "pt",
+      "floor": "一号门外广场",
+      "category": "活动",
+      "when": "2026-12-18",
+      "source": "平潭网",
+      "sourceUrl": "https://www.ptnet.cn/a/2026-12/17/content_2138253.html",
+      "confidence": "ok",
+      "note": "12月18日至20日，实验区经济发展局举办「惠聚岚岛·焕新生活」活动。",
+      "id": 1001
+    },
+    {
+      "type": "comp",
+      "subtype": "open",
+      "brand": "盒马鲜生",
+      "title": "盒马新春快闪店将于12月22日在瑞安新湖银泰城一号门开业",
+      "mall": "ra",
+      "floor": "一号门",
+      "category": "超市",
+      "when": "2026-12-22",
+      "source": "瑞安论坛",
+      "sourceUrl": "https://bbs.ruian.com/thread-8867859-1-1.html",
+      "confidence": "ok",
+      "note": "瑞安新湖银泰城官方账号预热，快闪店主打爆款烘焙与新鲜水果，档期贯穿春节。",
+      "id": 1002
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "2027跨年演唱会",
+      "title": "台州银泰城博纳国际影城演出厅举办2027跨年演唱会台州站",
+      "mall": "lq",
+      "floor": "F3",
+      "category": "演出",
+      "when": "2026-12-31",
+      "source": "东方票务",
+      "sourceUrl": "https://www.df962388.com/yanchu/455120.html",
+      "confidence": "ok",
+      "note": "流行金曲live现场，地点为中心大道3899号台州银泰城F3。",
+      "id": 1003
+    },
+    {
+      "type": "comp",
+      "subtype": "event",
+      "brand": "消防实战演练",
+      "title": "衢州鹿鸣岛银泰inPARK举办消防安全实战演练",
+      "mall": "qz",
+      "floor": "—",
+      "category": "活动",
+      "when": "2026-12-15",
+      "source": "浙江工人日报",
+      "sourceUrl": "https://www.zjgrrb.cn/html/2026-12/16/content_146743_20105613.htm",
+      "confidence": "ok",
+      "note": "衢州智慧新城消防安全专业委员会办公室组织，模拟商场火情应急处置。",
+      "id": 1004
     }
   ]
 };
